@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-11-26T10:15:39.261Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-11-26T10:15:39.367Z",
-    "agen": "fikri",
-    "teks": "statistik 8 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-11-26T10:15:39.371Z",
-    "agen": "tick",
-    "teks": "selesai dalam 19 detik",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-11-26T11:50:54.630Z",
-    "agen": "nadia",
-    "teks": "2026-W49-U1: setuju -> terjadwal (tayang 2026-12-04T09:00:00.000Z)",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-11-26T13:25:04.951Z",
     "agen": "tick",
     "teks": "denyut dimulai",
@@ -477,6 +453,30 @@
     "t": "2026-11-28T18:55:28.562Z",
     "agen": "tick",
     "teks": "selesai dalam 58 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-11-28T21:50:15.998Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-11-28T21:52:00.845Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 3901 | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-11-28T21:52:00.958Z",
+    "agen": "fikri",
+    "teks": "statistik 10 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-11-28T21:52:00.961Z",
+    "agen": "tick",
+    "teks": "selesai dalam 105 detik",
     "tingkat": "info"
   }
 ]
