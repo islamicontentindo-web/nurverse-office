@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-11-29T04:00:07.490Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-11-29T04:01:30.503Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Expected ',' or ']' after array element in JSON at position 9341",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-11-29T04:01:30.651Z",
-    "agen": "fikri",
-    "teks": "statistik 10 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-11-29T04:01:30.654Z",
-    "agen": "tick",
-    "teks": "selesai dalam 83 detik",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-11-29T07:16:32.484Z",
     "agen": "tick",
     "teks": "denyut dimulai",
@@ -477,6 +453,30 @@
     "t": "2026-12-01T14:10:18.763Z",
     "agen": "tick",
     "teks": "selesai dalam 11 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-01T16:59:10.729Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-01T16:59:21.054Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-01T16:59:21.206Z",
+    "agen": "fikri",
+    "teks": "statistik 10 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-01T16:59:21.208Z",
+    "agen": "tick",
+    "teks": "selesai dalam 10 detik",
     "tingkat": "info"
   }
 ]
