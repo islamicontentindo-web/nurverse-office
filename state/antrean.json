@@ -317,6 +317,101 @@
         ],
         "hadis": []
       }
+    },
+    {
+      "pekan": "2026-W50",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-02T11:17:59.326Z",
+      "id": "2026-W50-U1",
+      "jenis": "utama",
+      "slot": "2026-12-11T09:00:00.000Z",
+      "topik": "Sabar dalam menghadapi ujian hidup",
+      "sudut": "Bagaimana cara kerja sabar mengubah beban berat menjadi ketenangan batin",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "al-baqarah:155-156"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W50",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-02T11:17:59.326Z",
+      "id": "2026-W50-S1",
+      "jenis": "short",
+      "slot": "2026-12-07T05:30:00.000Z",
+      "topik": "Sabar dalam menghadapi ujian hidup",
+      "sudut": "Kesalahan umum saat menganggap ujian sebagai bentuk hukuman semata",
+      "formula": "kesalahan-umum",
+      "dalil": {
+        "ayat": [
+          "al-ankabut:2"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W50",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-02T11:17:59.326Z",
+      "id": "2026-W50-S2",
+      "jenis": "short",
+      "slot": "2026-12-07T22:30:00.000Z",
+      "topik": "Sabar dalam menghadapi ujian hidup",
+      "sudut": "Pertanyaan tentang apa yang sebenarnya terjadi pada jiwa saat sabar dijalankan",
+      "formula": "pertanyaan-yang-tak-bisa-ditutup",
+      "dalil": {
+        "ayat": [
+          "ar-rad:24"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W50",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-02T11:17:59.326Z",
+      "id": "2026-W50-S3",
+      "jenis": "short",
+      "slot": "2026-12-09T11:30:00.000Z",
+      "topik": "Sabar dalam menghadapi ujian hidup",
+      "sudut": "Taruhan kehilangan ketenangan jika terus menolak takdir yang datang",
+      "formula": "taruhan-kehilangan",
+      "dalil": {
+        "ayat": [
+          "at-taghabun:11"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W50",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-02T11:17:59.326Z",
+      "id": "2026-W50-S4",
+      "jenis": "short",
+      "slot": "2026-12-12T01:00:00.000Z",
+      "topik": "Sabar dalam menghadapi ujian hidup",
+      "sudut": "Pernyataan tegas tentang buah manis dari kesabaran yang konsisten",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "az-zumar:10"
+        ],
+        "hadis": []
+      }
     }
   ]
 }

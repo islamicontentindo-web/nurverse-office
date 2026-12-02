@@ -1,8 +1,8 @@
 {
-  "dibuat": "2026-11-25T10:16:44.385Z",
-  "pekan": "2026-W48",
+  "dibuat": "2026-12-02T11:17:52.540Z",
+  "pekan": "2026-W49",
   "musim": {
-    "hijriah": "15 Jumadil Akhir 1448",
+    "hijriah": "22 Jumadil Akhir 1448",
     "bulan_ini": [
       "sabar dalam ujian"
     ],
@@ -12,65 +12,65 @@
     "catatan": "Hari Jumat: tema Jumat/shalawat/sedekah selalu relevan."
   },
   "tren_id": [
-    "melbourne victory fc vs viettel fc standings",
-    "kodak slidetag",
-    "kenaikan umk 2027",
-    "tokyo vs sanfrecce",
-    "viettel fc",
-    "gta vi pc",
-    "bmkg juanda",
-    "psim",
-    "kashima vs jeonbuk",
-    "bank indonesia"
+    "the cong viettel",
+    "acl elite",
+    "psgc",
+    "timnas putri indonesia",
+    "cong an ha noi fc",
+    "rans",
+    "aston villa vs everton",
+    "brentford vs arsenal",
+    "klasemen acl 2",
+    "acl2"
   ],
   "outlier": [
     {
       "judul": "Kisah Penciptaan Nabi Adam Part 1: Bumi Bersumpah Menolak Tanahnya Diambil",
       "kanal": "Karomah Islam",
-      "tayang": 1940553,
-      "median_kanal": 7321.5,
-      "kelipatan": 265,
-      "umur_hari": 14
+      "tayang": 2081716,
+      "median_kanal": 4129,
+      "kelipatan": 504.2,
+      "umur_hari": 21
+    },
+    {
+      "judul": "bangga Indonesia🇮🇩#dakwah #trending #motivasi #shortvideo #fyp #short #viralvidio #islam #quotes",
+      "kanal": "Din kalipang",
+      "tayang": 1700483,
+      "median_kanal": 9582.5,
+      "kelipatan": 177.5,
+      "umur_hari": 6
+    },
+    {
+      "judul": "Semoga bermanfaat #dakwah #trending #motivasi #shortvidio #fyp #short #viralvidio #islam #quotes",
+      "kanal": "Ciara News",
+      "tayang": 1976072,
+      "median_kanal": 19329.5,
+      "kelipatan": 102.2,
+      "umur_hari": 7
+    },
+    {
+      "judul": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "kanal": "wansberita",
+      "tayang": 1551013,
+      "median_kanal": 16535,
+      "kelipatan": 93.8,
+      "umur_hari": 7
     },
     {
       "judul": "Batu yang Dibenci Satu Kampung #shorts #kisahhikmah #ceritaislami #animasiislami #hikmah",
       "kanal": "Kisah Teduh",
-      "tayang": 2430620,
-      "median_kanal": 21260,
-      "kelipatan": 114.3,
-      "umur_hari": 9
+      "tayang": 2462842,
+      "median_kanal": 39941.5,
+      "kelipatan": 61.7,
+      "umur_hari": 16
     },
     {
-      "judul": "Kebaikan sepiring nasi goreng #islam #motivasi #selfreminder #viralshorts",
-      "kanal": "bekal akhirat",
-      "tayang": 2508079,
-      "median_kanal": 23431.5,
-      "kelipatan": 107,
-      "umur_hari": 12
-    },
-    {
-      "judul": "Ini Dia Keadilan Yang Sesungguhnya Ya Guys #dakwah #motivasiislami #renungan #shortindonesia",
-      "kanal": "Catatan Harian",
-      "tayang": 2086796,
-      "median_kanal": 25905,
-      "kelipatan": 80.6,
-      "umur_hari": 18
-    },
-    {
-      "judul": "Semoga bermanfaat#dakwah#trending#motivasisshortvideo#fyp#short#viralvicis#islam#quotes",
-      "kanal": "Jonberita",
-      "tayang": 2385710,
-      "median_kanal": 248623.5,
-      "kelipatan": 9.6,
-      "umur_hari": 4
-    },
-    {
-      "judul": "PRIA BERUNTUNG INI MENDAPATKAN POHON KURMA DI SURGA! Kisah Abu Duhdah  #kisahislam",
-      "kanal": "Bersama Rasulullah",
-      "tayang": 1487563,
-      "median_kanal": 425441,
-      "kelipatan": 3.5,
-      "umur_hari": 17
+      "judul": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "kanal": "Rizkia News",
+      "tayang": 1748236,
+      "median_kanal": 55852,
+      "kelipatan": 31.3,
+      "umur_hari": 8
     }
   ],
   "catatan": []
