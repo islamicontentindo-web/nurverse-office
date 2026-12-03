@@ -1,9 +1,9 @@
 {
-  "diperbarui": "2026-12-03T19:59:13.981Z",
+  "diperbarui": "2026-12-03T22:54:05.541Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
-    "llm": 0,
+    "llm": 2,
     "batas": 30
   },
   "peringatan": [
@@ -49,11 +49,11 @@
     {
       "id": "2026-W50-U1",
       "jenis": "utama",
-      "judul": "Sabar dalam menghadapi ujian hidup",
-      "status": "rencana",
-      "label": "direncanakan",
+      "judul": "Cara Sabar Mengubah Beban Jadi Ketenangan",
+      "status": "menunggu_persetujuan",
+      "label": "menunggu persetujuanmu",
       "slot": "2026-12-11T09:00:00.000Z",
-      "ytId": null
+      "ytId": "1lsykEwUhcI"
     },
     {
       "id": "2026-W49-S4",
@@ -138,6 +138,60 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-12-03T22:54:05.539Z",
+      "agen": "fikri",
+      "teks": "statistik 10 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-03T22:54:05.423Z",
+      "agen": "nadia",
+      "teks": "2026-W50-U1 terunggah (menunggu_persetujuan), tayang 2026-12-11T09:00:00.000Z",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-03T22:54:05.422Z",
+      "agen": "nadia",
+      "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
+      "tingkat": "peringatan"
+    },
+    {
+      "t": "2026-12-03T22:51:21.424Z",
+      "agen": "dika",
+      "teks": "render 2026-W50-U1 (20 adegan)…",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-03T22:49:06.899Z",
+      "agen": "hasan",
+      "teks": "2026-W50-U1: dalil dibuang (tak terverifikasi): al-baqarah:155-156",
+      "tingkat": "peringatan"
+    },
+    {
+      "t": "2026-12-03T22:49:01.653Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-03T22:47:59.242Z",
+      "agen": "laila",
+      "teks": "naskah utama: \"Cara Sabar Mengubah Beban Jadi Ketenangan\"",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-03T22:47:08.421Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-03T19:59:13.982Z",
+      "agen": "tick",
+      "teks": "selesai dalam 10 detik",
+      "tingkat": "info"
+    },
     {
       "t": "2026-12-03T19:59:13.979Z",
       "agen": "fikri",
@@ -232,60 +286,6 @@
       "t": "2026-12-03T08:34:06.502Z",
       "agen": "tick",
       "teks": "selesai dalam 13 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T08:34:06.500Z",
-      "agen": "fikri",
-      "teks": "statistik 10 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T08:34:06.391Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-03T08:33:53.302Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T05:14:23.920Z",
-      "agen": "tick",
-      "teks": "selesai dalam 12 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T05:14:23.918Z",
-      "agen": "fikri",
-      "teks": "statistik 10 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T05:14:23.750Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-03T05:14:11.544Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T02:26:24.976Z",
-      "agen": "tick",
-      "teks": "selesai dalam 133 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T02:26:24.973Z",
-      "agen": "fikri",
-      "teks": "statistik 10 video diperbarui",
       "tingkat": "info"
     }
   ]

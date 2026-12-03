@@ -1,0 +1,376 @@
+{
+  "id": "2026-W50-U1",
+  "jenis": "utama",
+  "gaya": "ilustrasi",
+  "ukuran": [
+    1920,
+    1080
+  ],
+  "judul": "Cara Sabar Mengubah Beban Jadi Ketenangan",
+  "thumb": "CARA KERJA SABAR",
+  "adegan": [
+    {
+      "i": 0,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "HANCUR",
+      "caption": false,
+      "narasi": "Sabar itu bukan menahan rasa sakit sampai kamu hancur tanpa suara.",
+      "teks": [
+        "BUKAN MENAHAN SAKIT",
+        "SAMPAI HANCUR"
+      ],
+      "hud": {
+        "label": "KUNCI KETENANGAN",
+        "baris": "CARA SABAR MENGUBAH BEBAN JADI"
+      }
+    },
+    {
+      "i": 1,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "MEMENDAM",
+      "caption": false,
+      "narasi": "Selama ini kamu mungkin mengira sabar berarti diam menelan segala kepedihan sendirian.",
+      "teks": [
+        "BUKAN SEKADAR",
+        "DIAM MEMENDAM"
+      ]
+    },
+    {
+      "i": 2,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "SESAK",
+      "caption": false,
+      "narasi": "Padahal, memendam luka tanpa arah hanya akan membuat dadamu terasa semakin sesak.",
+      "teks": [
+        "MEMENDAM LUKA",
+        "MEMBUAT SESAK"
+      ]
+    },
+    {
+      "i": 3,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "KALAH",
+      "caption": false,
+      "narasi": "Sabar yang diajarkan bukanlah kepasrahan buta dari jiwa yang sudah menyerah kalah.",
+      "teks": [
+        "BUKAN KEPASRAHAN",
+        "ORANG KALAH"
+      ]
+    },
+    {
+      "i": 4,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "PENGHANCUR",
+      "caption": false,
+      "narasi": "Sabar adalah kesadaran penuh bahwa ujian hadir bukan untuk menghancurkan langkah hidupmu.",
+      "teks": [
+        "UJIAN BUKAN",
+        "PENGHANCUR DIRIMU"
+      ]
+    },
+    {
+      "i": 5,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "UJIAN",
+      "caption": false,
+      "narasi": "Sejak awal, hidup memang dirancang dengan ujian rasa takut, lapar, dan kekurangan.",
+      "teks": [
+        "HIDUP DIRANCANG",
+        "DENGAN UJIAN"
+      ]
+    },
+    {
+      "i": 6,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "GEMBIRA",
+      "caption": false,
+      "narasi": "Namun perhatikan bagaimana kabar gembira dijanjikan khusus bagi orang-orang yang bersabar.",
+      "teks": [
+        "KABAR GEMBIRA",
+        "BAGI YANG SABAR"
+      ]
+    },
+    {
+      "i": 7,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "LEPASKAN",
+      "caption": false,
+      "narasi": "Cara kerja sabar dimulai saat kamu melepaskan rasa ingin mengatur semua hasil.",
+      "teks": [
+        "LEPASKAN OBSESI",
+        "MENGATUR HASIL"
+      ]
+    },
+    {
+      "i": 8,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "KUASAMU",
+      "caption": false,
+      "narasi": "Beban terasa sangat berat karena kamu memaksa memikul hal di luar kuasamu.",
+      "teks": [
+        "MEMIKUL HAL",
+        "DI LUAR KUASAMU"
+      ]
+    },
+    {
+      "i": 9,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "ALLAH",
+      "caption": false,
+      "narasi": "Ketika kamu sadar semua milik Allah, pundakmu seketika melepaskan beban yang semu.",
+      "teks": [
+        "SEMUA MILIK ALLAH",
+        "LEPASKAN BEBAN"
+      ]
+    },
+    {
+      "i": 10,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "HAKIKAT",
+      "caption": false,
+      "narasi": "Kalimat istirja bukan sekadar ucapan duka, melainkan pengingat tempat kamu pulang bersandar.",
+      "teks": [
+        "PENGINGAT KEMBALI",
+        "PADA HAKIKAT"
+      ]
+    },
+    {
+      "i": 11,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "PANIK",
+      "caption": false,
+      "narasi": "Menyadari kepemilikan Allah membuat hatimu tidak lagi panik saat kehilangan sesuatu.",
+      "teks": [
+        "HATI TIDAK PANIK",
+        "SAAT KEHILANGAN"
+      ]
+    },
+    {
+      "i": 12,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "JEDA",
+      "caption": false,
+      "narasi": "Sabar memberi jeda antara rasa sakit yang datang dan reaksi yang kamu pilih.",
+      "teks": [
+        "MEMBERI JEDA",
+        "SEBELUM BEREAKSI"
+      ]
+    },
+    {
+      "i": 13,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "TUMBUH",
+      "caption": false,
+      "narasi": "Di dalam jeda itulah, ketenangan batin mulai tumbuh menggantikan amarah dan kecewa.",
+      "teks": [
+        "KETENANGAN BATIN",
+        "MULAI TUMBUH"
+      ]
+    },
+    {
+      "i": 14,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "MENYESAL",
+      "caption": false,
+      "narasi": "Kamu tidak lagi sibuk menyalahkan takdir atau menyesali hal yang telah terlewat.",
+      "teks": [
+        "BERHENTI MENYESAL",
+        "DAN MENYALAHKAN"
+      ]
+    },
+    {
+      "i": 15,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "JERNIH",
+      "caption": false,
+      "narasi": "Pikiranmu menjadi jernih untuk melangkah dan mengambil tindakan yang paling bijak.",
+      "teks": [
+        "PIKIRAN JERNIH",
+        "MENGAMBIL LANGKAH"
+      ]
+    },
+    {
+      "i": 16,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "MEMULIH",
+      "caption": false,
+      "narasi": "Rasa perihnya mungkin masih ada, tetapi penderitaan batinmu perlahan mereda hilang.",
+      "teks": [
+        "PERIH MEREDA",
+        "HATI MEMULIH"
+      ]
+    },
+    {
+      "i": 17,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "MENDEKAT",
+      "caption": false,
+      "narasi": "Beban berat itu kini berubah menjadi sarana yang mendekatkanmu kepada Sang Pencipta.",
+      "teks": [
+        "MENDEKAT KEPADA",
+        "SANG PENCIPTA"
+      ]
+    },
+    {
+      "i": 18,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "KETENANGAN",
+      "caption": false,
+      "narasi": "Ketenangan sejati bukan hilangnya badai, melainkan hati yang teguh bersandar pada-Nya.",
+      "teks": [
+        "KETENANGAN SEJATI",
+        "DALAM BADAI"
+      ]
+    },
+    {
+      "i": 19,
+      "tipe": "penutup",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "SERAHKAN",
+      "caption": false,
+      "narasi": "Mari luaskan sabarmu hari ini dengan menyerahkan setiap ujung urusan kepada Allah.",
+      "teks": [
+        "SERAHKAN SETIAP",
+        "URUSAN PADA-NYA"
+      ],
+      "handle": "@nurverse"
+    }
+  ]
+}

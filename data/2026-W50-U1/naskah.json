@@ -1,0 +1,327 @@
+{
+  "adegan": [
+    {
+      "jenis": "renungan",
+      "narasi": "Sabar itu bukan menahan rasa sakit sampai kamu hancur tanpa suara.",
+      "teks": [
+        "BUKAN MENAHAN SAKIT",
+        "SAMPAI HANCUR"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "duduk",
+      "sorot": "HANCUR",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Selama ini kamu mungkin mengira sabar berarti diam menelan segala kepedihan sendirian.",
+      "teks": [
+        "BUKAN SEKADAR",
+        "DIAM MEMENDAM"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "tunduk",
+      "sorot": "MEMENDAM",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Padahal, memendam luka tanpa arah hanya akan membuat dadamu terasa semakin sesak.",
+      "teks": [
+        "MEMENDAM LUKA",
+        "MEMBUAT SESAK"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "berdiri",
+      "sorot": "SESAK"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sabar yang diajarkan bukanlah kepasrahan buta dari jiwa yang sudah menyerah kalah.",
+      "teks": [
+        "BUKAN KEPASRAHAN",
+        "ORANG KALAH"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "berdiri",
+      "sorot": "KALAH",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sabar adalah kesadaran penuh bahwa ujian hadir bukan untuk menghancurkan langkah hidupmu.",
+      "teks": [
+        "UJIAN BUKAN",
+        "PENGHANCUR DIRIMU"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdiri",
+      "sorot": "PENGHANCUR"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sejak awal, hidup memang dirancang dengan ujian rasa takut, lapar, dan kekurangan.",
+      "teks": [
+        "HIDUP DIRANCANG",
+        "DENGAN UJIAN"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "tunduk",
+      "sorot": "UJIAN",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Namun perhatikan bagaimana kabar gembira dijanjikan khusus bagi orang-orang yang bersabar.",
+      "teks": [
+        "KABAR GEMBIRA",
+        "BAGI YANG SABAR"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "GEMBIRA"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Cara kerja sabar dimulai saat kamu melepaskan rasa ingin mengatur semua hasil.",
+      "teks": [
+        "LEPASKAN OBSESI",
+        "MENGATUR HASIL"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "duduk",
+      "sorot": "LEPASKAN",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Beban terasa sangat berat karena kamu memaksa memikul hal di luar kuasamu.",
+      "teks": [
+        "MEMIKUL HAL",
+        "DI LUAR KUASAMU"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "KUASAMU",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Ketika kamu sadar semua milik Allah, pundakmu seketika melepaskan beban yang semu.",
+      "teks": [
+        "SEMUA MILIK ALLAH",
+        "LEPASKAN BEBAN"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "duduk",
+      "sorot": "ALLAH"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Kalimat istirja bukan sekadar ucapan duka, melainkan pengingat tempat kamu pulang bersandar.",
+      "teks": [
+        "PENGINGAT KEMBALI",
+        "PADA HAKIKAT"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "berdoa",
+      "sorot": "HAKIKAT"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Menyadari kepemilikan Allah membuat hatimu tidak lagi panik saat kehilangan sesuatu.",
+      "teks": [
+        "HATI TIDAK PANIK",
+        "SAAT KEHILANGAN"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "duduk",
+      "sorot": "PANIK"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sabar memberi jeda antara rasa sakit yang datang dan reaksi yang kamu pilih.",
+      "teks": [
+        "MEMBERI JEDA",
+        "SEBELUM BEREAKSI"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "JEDA",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Di dalam jeda itulah, ketenangan batin mulai tumbuh menggantikan amarah dan kecewa.",
+      "teks": [
+        "KETENANGAN BATIN",
+        "MULAI TUMBUH"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "duduk",
+      "sorot": "TUMBUH",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Kamu tidak lagi sibuk menyalahkan takdir atau menyesali hal yang telah terlewat.",
+      "teks": [
+        "BERHENTI MENYESAL",
+        "DAN MENYALAHKAN"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "MENYESAL"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Pikiranmu menjadi jernih untuk melangkah dan mengambil tindakan yang paling bijak.",
+      "teks": [
+        "PIKIRAN JERNIH",
+        "MENGAMBIL LANGKAH"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdiri",
+      "sorot": "JERNIH"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Rasa perihnya mungkin masih ada, tetapi penderitaan batinmu perlahan mereda hilang.",
+      "teks": [
+        "PERIH MEREDA",
+        "HATI MEMULIH"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "ruku",
+      "sorot": "MEMULIH"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Beban berat itu kini berubah menjadi sarana yang mendekatkanmu kepada Sang Pencipta.",
+      "teks": [
+        "MENDEKAT KEPADA",
+        "SANG PENCIPTA"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "sujud",
+      "sorot": "MENDEKAT"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Ketenangan sejati bukan hilangnya badai, melainkan hati yang teguh bersandar pada-Nya.",
+      "teks": [
+        "KETENANGAN SEJATI",
+        "DALAM BADAI"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "duduk",
+      "sorot": "KETENANGAN"
+    },
+    {
+      "jenis": "penutup",
+      "narasi": "Mari luaskan sabarmu hari ini dengan menyerahkan setiap ujung urusan kepada Allah.",
+      "teks": [
+        "SERAHKAN SETIAP",
+        "URUSAN PADA-NYA"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdoa",
+      "sorot": "SERAHKAN",
+      "prop": [
+        "pintu"
+      ]
+    }
+  ],
+  "hook": "Sabar itu bukan menahan rasa sakit sampai kamu hancur tanpa suara.",
+  "label": "KUNCI KETENANGAN",
+  "judul": "Cara Sabar Mengubah Beban Jadi Ketenangan",
+  "thumb": "CARA KERJA SABAR",
+  "deskripsi": "Sabar sering disalahartikan sebagai kepasrahan pasif saat menghadapi rasa sakit. Padahal, sabar adalah proses sadar yang meringankan beban hidup dan menghadirkan ketenangan batin. Temukan bagaimana cara kerja sabar mengubah sudut pandangmu terhadap setiap ujian hidup.",
+  "tag": [
+    "sabar dalam islam",
+    "cara sabar",
+    "ketenangan batin",
+    "menghadapi ujian hidup",
+    "self reminder islami",
+    "motivasi islami",
+    "al baqarah 155 156",
+    "mengatasi masalah hidup",
+    "iman dan sabar",
+    "nurverse"
+  ],
+  "kueri": [
+    "cara sabar menghadapi masalah berat",
+    "arti sabar yang sesungguhnya dalam islam",
+    "mengapa hidup penuh ujian menurut islam"
+  ],
+  "masalah_paket": [],
+  "hook_info": {
+    "teks": "Sabar itu bukan menahan rasa sakit sampai kamu hancur tanpa suara.",
+    "skor": 39,
+    "panel": {
+      "spesifik": 34,
+      "menyapa": 46,
+      "taruhan": 22,
+      "penasaran": 58,
+      "ringkas": 90
+    },
+    "semua": [
+      [
+        "Sabar itu bukan menahan rasa sakit sampai kamu hancur tanpa suara.",
+        39
+      ],
+      [
+        "Sabar bukan diam menerima nasib, tapi cara hatimu mengambil kendali atas keadaan.",
+        39
+      ],
+      [
+        "Kamu keliru jika mengira sabar adalah tanda kepasrahan orang yang kalah.",
+        38
+      ],
+      [
+        "Beban hidupmu terasa membunuh bukan karena berat, tapi karena caramu bersabar keliru.",
+        36
+      ],
+      [
+        "Menahan luka tanpa kepastian bukanlah sabar, melainkan menyiksa batinmu sendiri perlahan.",
+        32
+      ]
+    ]
+  }
+}
