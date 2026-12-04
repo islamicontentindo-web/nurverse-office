@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-04T07:27:36.322Z",
+  "diperbarui": "2026-12-04T10:18:40.785Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
@@ -7,7 +7,7 @@
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "naskah: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout"
   ],
   "antrean": [
     {
@@ -95,8 +95,8 @@
       "id": "2026-W49-U1",
       "jenis": "utama",
       "judul": "Rahasia Tetap Tenang Saat Semua Rencana Berantakan",
-      "status": "terjadwal",
-      "label": "terjadwal",
+      "status": "tayang",
+      "label": "tayang",
       "slot": "2026-12-04T09:00:00.000Z",
       "ytId": "8gL2E4Bw7Ug"
     },
@@ -138,6 +138,30 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-12-04T10:18:40.783Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-04T10:18:40.571Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-04T10:14:40.560Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-04T07:27:36.322Z",
+      "agen": "tick",
+      "teks": "selesai dalam 77 detik",
+      "tingkat": "info"
+    },
     {
       "t": "2026-12-04T07:27:36.320Z",
       "agen": "fikri",
@@ -262,30 +286,6 @@
       "t": "2026-12-03T19:59:13.982Z",
       "agen": "tick",
       "teks": "selesai dalam 10 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T19:59:13.979Z",
-      "agen": "fikri",
-      "teks": "statistik 10 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T19:59:13.843Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-03T19:59:03.548Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-03T17:06:05.995Z",
-      "agen": "tick",
-      "teks": "selesai dalam 11 detik",
       "tingkat": "info"
     }
   ]
