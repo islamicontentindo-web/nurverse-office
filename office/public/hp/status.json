@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-05T13:07:08.312Z",
+  "diperbarui": "2026-12-05T15:55:39.980Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
@@ -7,7 +7,7 @@
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 12450 | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "naskah: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 3998 | The operation was aborted due to timeout"
   ],
   "antrean": [
     {
@@ -139,6 +139,30 @@
   ],
   "log": [
     {
+      "t": "2026-12-05T15:55:39.977Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-05T15:55:39.850Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 3998 | The operation was aborted due to timeout",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-05T15:51:42.164Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-05T13:07:08.313Z",
+      "agen": "tick",
+      "teks": "selesai dalam 48 detik",
+      "tingkat": "info"
+    },
+    {
       "t": "2026-12-05T13:07:08.310Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
@@ -260,30 +284,6 @@
     },
     {
       "t": "2026-12-04T22:00:23.632Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-04T22:00:23.445Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: tidak ada JSON | The operation was aborted due to timeout",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-04T21:56:52.831Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-04T19:13:32.976Z",
-      "agen": "tick",
-      "teks": "selesai dalam 125 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-04T19:13:32.973Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
       "tingkat": "info"
