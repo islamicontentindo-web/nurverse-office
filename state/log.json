@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-04T04:20:50.893Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-04T04:24:34.873Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 11779 | The operation was aborted due to timeout",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-04T04:24:35.055Z",
-    "agen": "fikri",
-    "teks": "statistik 10 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-04T04:24:35.057Z",
-    "agen": "tick",
-    "teks": "selesai dalam 224 detik",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-04T07:26:18.968Z",
     "agen": "tick",
     "teks": "denyut dimulai",
@@ -477,6 +453,30 @@
     "t": "2026-12-06T13:04:39.448Z",
     "agen": "tick",
     "teks": "selesai dalam 240 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-06T15:52:12.165Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-06T15:54:15.081Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-06T15:54:15.195Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-06T15:54:15.197Z",
+    "agen": "tick",
+    "teks": "selesai dalam 123 detik",
     "tingkat": "info"
   }
 ]
