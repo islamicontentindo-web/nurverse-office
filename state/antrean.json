@@ -415,6 +415,102 @@
         ],
         "hadis": []
       }
+    },
+    {
+      "pekan": "2026-W51",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-09T13:41:52.981Z",
+      "id": "2026-W51-U1",
+      "jenis": "utama",
+      "slot": "2026-12-18T09:00:00.000Z",
+      "topik": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "sudut": "Bagaimana cara hati tetap tenang saat beban terasa melampaui batas kemampuan",
+      "formula": "taruhan-kehilangan",
+      "dalil": {
+        "ayat": [
+          "al-baqarah:155",
+          "al-baqarah:156"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W51",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-09T13:41:52.981Z",
+      "id": "2026-W51-S1",
+      "jenis": "short",
+      "slot": "2026-12-14T05:30:00.000Z",
+      "topik": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "sudut": "Kesalahan umum saat merasa ujian hidup ini paling berat dibanding orang lain",
+      "formula": "kesalahan-umum",
+      "dalil": {
+        "ayat": [
+          "al-ankabut:2"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W51",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-09T13:41:52.981Z",
+      "id": "2026-W51-S2",
+      "jenis": "short",
+      "slot": "2026-12-14T22:30:00.000Z",
+      "topik": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "sudut": "Pertanyaan yang membuatmu merenung mengapa kesulitan datang bertubi-tubi",
+      "formula": "pertanyaan-yang-tak-bisa-ditutup",
+      "dalil": {
+        "ayat": [
+          "at-talaq:7"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W51",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-09T13:41:52.981Z",
+      "id": "2026-W51-S3",
+      "jenis": "short",
+      "slot": "2026-12-16T11:30:00.000Z",
+      "topik": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "sudut": "Pernyataan tegas tentang akhir dari setiap rasa sabar yang tersembunyi",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "az-zumar:10"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W51",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-09T13:41:52.981Z",
+      "id": "2026-W51-S4",
+      "jenis": "short",
+      "slot": "2026-12-19T01:00:00.000Z",
+      "topik": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "sudut": "Taruhan apa yang kamu miliki jika ternyata keluhanmu selama ini menghapus pahala sabarmu",
+      "formula": "taruhan-kehilangan",
+      "dalil": {
+        "ayat": [
+          "ali-imran:200"
+        ],
+        "hadis": []
+      }
     }
   ]
 }

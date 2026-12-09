@@ -1,5 +1,5 @@
 {
-  "dibuat": "2026-12-09T10:53:46.714Z",
+  "dibuat": "2026-12-09T13:41:36.453Z",
   "pekan": "2026-W50",
   "musim": {
     "hijriah": "29 Jumadil Akhir 1448",
@@ -12,65 +12,65 @@
     "catatan": "Hari Jumat: tema Jumat/shalawat/sedekah selalu relevan."
   },
   "tren_id": [
-    "tokyo verdy",
-    "marc-andre ter stegen",
-    "roy suryo",
-    "real betis vs como",
-    "persib vs jdt",
-    "arema",
-    "teheran",
-    "setyo budiyanto",
-    "emiten",
-    "pss"
+    "bank dunia",
+    "klasemen persebaya",
+    "dortmund vs inter",
+    "robert downey jr",
+    "daud yordan",
+    "fomc",
+    "xiaomi 18",
+    "borneo fc",
+    "isya hari ini",
+    "keuangan"
   ],
   "outlier": [
     {
       "judul": "\"Dia selamatkan anaknya, dibalas madu. Beruang saja tahu terima kasih. #muhasabah #vibes",
       "kanal": "Bunda Zijul Edukasi",
-      "tayang": 2581791,
-      "median_kanal": 1546,
-      "kelipatan": 1670,
+      "tayang": 2592407,
+      "median_kanal": 1553.5,
+      "kelipatan": 1668.8,
       "umur_hari": 18
     },
     {
       "judul": "#doaharian #shortvideo",
       "kanal": "Sahabat Muslim",
-      "tayang": 3133339,
-      "median_kanal": 3710,
-      "kelipatan": 844.6,
+      "tayang": 3144469,
+      "median_kanal": 2884,
+      "kelipatan": 1090.3,
       "umur_hari": 8
     },
     {
       "judul": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
       "kanal": "DRAMA POLITIK",
-      "tayang": 6029361,
-      "median_kanal": 14437.5,
-      "kelipatan": 417.6,
+      "tayang": 6114267,
+      "median_kanal": 23644,
+      "kelipatan": 258.6,
       "umur_hari": 8
     },
     {
       "judul": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
       "kanal": "GOSIP TANAH AIR ",
-      "tayang": 5053119,
-      "median_kanal": 17262.5,
-      "kelipatan": 292.7,
+      "tayang": 5066061,
+      "median_kanal": 25529,
+      "kelipatan": 198.4,
+      "umur_hari": 7
+    },
+    {
+      "judul": "i am Muslim, Alhamdulillah Iran 😱🫀🥹 #motivation​ #eidmubarak​ #allahuakbar​ #mashallahﷺ​  #eid​",
+      "kanal": "Game Challenge Hub YT",
+      "tayang": 3627904,
+      "median_kanal": 112438.5,
+      "kelipatan": 32.3,
       "umur_hari": 7
     },
     {
       "judul": "kisah Hikmah: seorang pemuda miskin yang jadi terkenal",
       "kanal": "Ismail attaki",
-      "tayang": 1353819,
-      "median_kanal": 49593,
-      "kelipatan": 27.3,
+      "tayang": 1355106,
+      "median_kanal": 50063,
+      "kelipatan": 27.1,
       "umur_hari": 8
-    },
-    {
-      "judul": "i am Muslim, Alhamdulillah Iran 😱🫀🥹 #motivation​ #eidmubarak​ #allahuakbar​ #mashallahﷺ​  #eid​",
-      "kanal": "Game Challenge Hub YT",
-      "tayang": 3615360,
-      "median_kanal": 183199.5,
-      "kelipatan": 19.7,
-      "umur_hari": 7
     }
   ],
   "catatan": []

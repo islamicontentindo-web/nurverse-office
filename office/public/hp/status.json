@@ -1,16 +1,60 @@
 {
-  "diperbarui": "2026-12-09T10:56:03.295Z",
+  "diperbarui": "2026-12-09T13:42:10.327Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
-    "llm": 0,
+    "llm": 1,
     "batas": 30
   },
   "peringatan": [
-    "rencana: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Expected ',' or ']' after array element in JSON at position 1579"
+    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ],
   "antrean": [
+    {
+      "id": "2026-W51-S4",
+      "jenis": "short",
+      "judul": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-19T01:00:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W51-S3",
+      "jenis": "short",
+      "judul": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-16T11:30:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W51-S2",
+      "jenis": "short",
+      "judul": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-14T22:30:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W51-S1",
+      "jenis": "short",
+      "judul": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-14T05:30:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W51-U1",
+      "jenis": "utama",
+      "judul": "Sabar dalam menghadapi himpitan ekonomi dan kehidupan",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-18T09:00:00.000Z",
+      "ytId": null
+    },
     {
       "id": "2026-W50-S4",
       "jenis": "short",
@@ -91,54 +135,45 @@
       "label": "direncanakan",
       "slot": "2026-11-30T05:30:00.000Z",
       "ytId": null
-    },
-    {
-      "id": "2026-W49-U1",
-      "jenis": "utama",
-      "judul": "Rahasia Tetap Tenang Saat Semua Rencana Berantakan",
-      "status": "tayang",
-      "label": "tayang",
-      "slot": "2026-12-04T09:00:00.000Z",
-      "ytId": "8gL2E4Bw7Ug"
-    },
-    {
-      "id": "2026-W48-S4",
-      "jenis": "short",
-      "judul": "Bahaya Kehilangan Damai di Ruang Tunggu #Shorts",
-      "status": "tayang",
-      "label": "tayang",
-      "slot": "2026-11-28T01:00:00.000Z",
-      "ytId": "H5ZmV3uCIkg"
-    },
-    {
-      "id": "2026-W48-S3",
-      "jenis": "short",
-      "judul": "Bebanmu Tidak Pernah Salah Alamat #Shorts",
-      "status": "tayang",
-      "label": "tayang",
-      "slot": "2026-11-25T11:30:00.000Z",
-      "ytId": "W3itLZA88KY"
-    },
-    {
-      "id": "2026-W48-S2",
-      "jenis": "short",
-      "judul": "Saat Semua Genggaman Terlepas Paksa #Shorts",
-      "status": "tayang",
-      "label": "tayang",
-      "slot": "2026-11-23T22:30:00.000Z",
-      "ytId": "T1IKyDExUjY"
-    },
-    {
-      "id": "2026-W48-S1",
-      "jenis": "short",
-      "judul": "Bukan Lemah, Inilah Rahasia di Balik Diam #Shorts",
-      "status": "tayang",
-      "label": "tayang",
-      "slot": "2026-11-23T05:30:00.000Z",
-      "ytId": "rpl1sa5JEOY"
     }
   ],
   "log": [
+    {
+      "t": "2026-12-09T13:42:10.325Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-09T13:42:10.206Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-09T13:41:52.981Z",
+      "agen": "bima",
+      "teks": "rencana 2026-W51: \"Sabar dalam menghadapi himpitan ekonomi dan kehidupan\" + 4 short",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-09T13:41:41.695Z",
+      "agen": "tara",
+      "teks": "riset selesai: 6 outlier, 10 tren ID",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-09T13:41:36.451Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-09T10:56:03.296Z",
+      "agen": "tick",
+      "teks": "selesai dalam 137 detik",
+      "tingkat": "info"
+    },
     {
       "t": "2026-12-09T10:56:03.293Z",
       "agen": "fikri",
@@ -251,42 +286,6 @@
       "t": "2026-12-08T22:03:48.927Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T22:03:48.825Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: tidak ada JSON | Expected ',' or ']' after array element in JSON at position 1803",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-08T22:00:52.669Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T19:09:24.272Z",
-      "agen": "tick",
-      "teks": "selesai dalam 240 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T19:09:24.268Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T19:09:24.119Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-08T19:05:24.106Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
       "tingkat": "info"
     }
   ]
