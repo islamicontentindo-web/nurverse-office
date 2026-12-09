@@ -1,8 +1,8 @@
 {
-  "dibuat": "2026-12-02T11:17:52.540Z",
-  "pekan": "2026-W49",
+  "dibuat": "2026-12-09T10:53:46.714Z",
+  "pekan": "2026-W50",
   "musim": {
-    "hijriah": "22 Jumadil Akhir 1448",
+    "hijriah": "29 Jumadil Akhir 1448",
     "bulan_ini": [
       "sabar dalam ujian"
     ],
@@ -12,65 +12,65 @@
     "catatan": "Hari Jumat: tema Jumat/shalawat/sedekah selalu relevan."
   },
   "tren_id": [
-    "the cong viettel",
-    "acl elite",
-    "psgc",
-    "timnas putri indonesia",
-    "cong an ha noi fc",
-    "rans",
-    "aston villa vs everton",
-    "brentford vs arsenal",
-    "klasemen acl 2",
-    "acl2"
+    "tokyo verdy",
+    "marc-andre ter stegen",
+    "roy suryo",
+    "real betis vs como",
+    "persib vs jdt",
+    "arema",
+    "teheran",
+    "setyo budiyanto",
+    "emiten",
+    "pss"
   ],
   "outlier": [
     {
-      "judul": "Kisah Penciptaan Nabi Adam Part 1: Bumi Bersumpah Menolak Tanahnya Diambil",
-      "kanal": "Karomah Islam",
-      "tayang": 2081716,
-      "median_kanal": 4129,
-      "kelipatan": 504.2,
-      "umur_hari": 21
+      "judul": "\"Dia selamatkan anaknya, dibalas madu. Beruang saja tahu terima kasih. #muhasabah #vibes",
+      "kanal": "Bunda Zijul Edukasi",
+      "tayang": 2581791,
+      "median_kanal": 1546,
+      "kelipatan": 1670,
+      "umur_hari": 18
     },
     {
-      "judul": "bangga Indonesia🇮🇩#dakwah #trending #motivasi #shortvideo #fyp #short #viralvidio #islam #quotes",
-      "kanal": "Din kalipang",
-      "tayang": 1700483,
-      "median_kanal": 9582.5,
-      "kelipatan": 177.5,
-      "umur_hari": 6
-    },
-    {
-      "judul": "Semoga bermanfaat #dakwah #trending #motivasi #shortvidio #fyp #short #viralvidio #islam #quotes",
-      "kanal": "Ciara News",
-      "tayang": 1976072,
-      "median_kanal": 19329.5,
-      "kelipatan": 102.2,
-      "umur_hari": 7
+      "judul": "#doaharian #shortvideo",
+      "kanal": "Sahabat Muslim",
+      "tayang": 3133339,
+      "median_kanal": 3710,
+      "kelipatan": 844.6,
+      "umur_hari": 8
     },
     {
       "judul": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
-      "kanal": "wansberita",
-      "tayang": 1551013,
-      "median_kanal": 16535,
-      "kelipatan": 93.8,
+      "kanal": "DRAMA POLITIK",
+      "tayang": 6029361,
+      "median_kanal": 14437.5,
+      "kelipatan": 417.6,
+      "umur_hari": 8
+    },
+    {
+      "judul": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
+      "kanal": "GOSIP TANAH AIR ",
+      "tayang": 5053119,
+      "median_kanal": 17262.5,
+      "kelipatan": 292.7,
       "umur_hari": 7
     },
     {
-      "judul": "Batu yang Dibenci Satu Kampung #shorts #kisahhikmah #ceritaislami #animasiislami #hikmah",
-      "kanal": "Kisah Teduh",
-      "tayang": 2462842,
-      "median_kanal": 39941.5,
-      "kelipatan": 61.7,
-      "umur_hari": 16
+      "judul": "kisah Hikmah: seorang pemuda miskin yang jadi terkenal",
+      "kanal": "Ismail attaki",
+      "tayang": 1353819,
+      "median_kanal": 49593,
+      "kelipatan": 27.3,
+      "umur_hari": 8
     },
     {
-      "judul": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
-      "kanal": "Rizkia News",
-      "tayang": 1748236,
-      "median_kanal": 55852,
-      "kelipatan": 31.3,
-      "umur_hari": 8
+      "judul": "i am Muslim, Alhamdulillah Iran 😱🫀🥹 #motivation​ #eidmubarak​ #allahuakbar​ #mashallahﷺ​  #eid​",
+      "kanal": "Game Challenge Hub YT",
+      "tayang": 3615360,
+      "median_kanal": 183199.5,
+      "kelipatan": 19.7,
+      "umur_hari": 7
     }
   ],
   "catatan": []
