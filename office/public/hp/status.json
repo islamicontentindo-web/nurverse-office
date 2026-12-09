@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-09T04:36:19.378Z",
+  "diperbarui": "2026-12-09T07:56:08.794Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
@@ -7,7 +7,7 @@
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "naskah: semua penyedia LLM gagal: The operation was aborted due to timeout | Expected ',' or ']' after array element in JSON at position 2277"
   ],
   "antrean": [
     {
@@ -139,6 +139,30 @@
   ],
   "log": [
     {
+      "t": "2026-12-09T07:56:08.793Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-09T07:56:08.653Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | Expected ',' or ']' after array element in JSON at position 2277",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-09T07:52:17.612Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-09T04:36:19.378Z",
+      "agen": "tick",
+      "teks": "selesai dalam 36 detik",
+      "tingkat": "info"
+    },
+    {
       "t": "2026-12-09T04:36:19.376Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
@@ -260,30 +284,6 @@
     },
     {
       "t": "2026-12-08T13:23:47.390Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T13:23:47.219Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-08T13:23:38.078Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T10:16:34.359Z",
-      "agen": "tick",
-      "teks": "selesai dalam 24 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-08T10:16:34.356Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
       "tingkat": "info"
