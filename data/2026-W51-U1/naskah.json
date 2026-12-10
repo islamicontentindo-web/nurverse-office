@@ -1,0 +1,288 @@
+{
+  "adegan": [
+    {
+      "jenis": "renungan",
+      "narasi": "Kalau kamu menyerah malam ini, kamu kehilangan kesempatan melihat bagaimana Allah menyelesaikan masalahmu.",
+      "teks": [
+        "Jangan Menyerah",
+        "Malam Ini"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "duduk",
+      "sorot": "Jangan",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Tagihan menumpuk dan isi dompet menipis sering kali membuat dada terasa sesak.",
+      "teks": [
+        "Beban Menumpuk",
+        "Dada Terasa Sesak"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "Sesak"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Kamu merasa sudah berjuang sekuat tenaga, tetapi hasilnya tetap terasa kurang.",
+      "teks": [
+        "Sudah Berjuang",
+        "Namun Terasa Kurang"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "berdiri",
+      "sorot": "Berjuang"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Rasa lelah itu sangat manusiawi ketika semua pintu seakan tertutup rapat.",
+      "teks": [
+        "Lelah Itu Wajar",
+        "Saat Pintu Tertutup"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "duduk",
+      "sorot": "Wajar",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Namun ingatlah, sempitnya rezeki bukanlah tanda bahwa kamu sedang ditinggalkan.",
+      "teks": [
+        "Sempitnya Rezeki",
+        "Bukan Tanda Ditinggal"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdiri",
+      "sorot": "Rezeki"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Terkadang, kesulitan hidup dihadirkan untuk membersihkan hati dari ketergantungan pada manusia.",
+      "teks": [
+        "Membersihkan Hati",
+        "Dari Ketergantungan"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "ruku",
+      "sorot": "Hati"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Kekurangan harta dan ketakutan adalah ujian yang memang telah dijanjikan terjadi.",
+      "teks": [
+        "Kurangnya Harta",
+        "Sebagai Ujian Nyata"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "duduk",
+      "sorot": "Harta"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Kita mengakui bahwa diri ini dan seluruh urusan sepenuhnya milik Allah semata.",
+      "teks": [
+        "Berserah Diri",
+        "Kepada Pemilik Hidup"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "Berserah"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Sabar bukan berarti hanya diam tanpa usaha dan pasrah pada kepedihan.",
+      "teks": [
+        "Sabar Bukan Berarti",
+        "Diam Tanpa Usaha"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "duduk",
+      "sorot": "Sabar",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sabar adalah menahan hati dari keluh kesah sambil terus melangkah mencari jalan.",
+      "teks": [
+        "Terus Melangkah",
+        "Di Tengah Luka"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "berdiri",
+      "sorot": "Melangkah"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Allah tidak pernah menuntut hasil akhir yang serba mewah dari perjuanganmu.",
+      "teks": [
+        "Bukan Hasil Akhir",
+        "Yang Dituntut"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "tunduk",
+      "sorot": "Akhir"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Yang dinilai adalah kesungguhan ikhtiar dan ketulusan hatimu dalam berserah diri.",
+      "teks": [
+        "Kesungguhan Usaha",
+        "Dan Ketulusan Hati"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdoa",
+      "sorot": "Ketulusan"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Hari esok selalu membawa takdir baru yang belum pernah kamu duga sebelumnya.",
+      "teks": [
+        "Harapan Baru",
+        "Di Hari Esok"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "berdiri",
+      "sorot": "Harapan",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Beban ini tidak akan bertahan selamanya, karena badai pun selalu ada akhirnya.",
+      "teks": [
+        "Badai Kehidupan",
+        "Pasti Kan Berlalu"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "duduk",
+      "sorot": "Berlalu"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Tarik napas perlahan dan lepaskan semua kecemasan yang memenuhi kepalamu saat ini.",
+      "teks": [
+        "Tenangkan Pikiran",
+        "Lepaskan Cemas"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "ruku",
+      "sorot": "Tenangkan"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Percayalah, tangan yang terangkat dalam doa tidak akan pernah kembali dengan sia-sia.",
+      "teks": [
+        "Doa Tak Pernah",
+        "Kembali Sia-Sia"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "sujud",
+      "sorot": "Doa"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Hatimu akan kembali lapang saat kamu meletakkan harapan hanya kepada Sang Pencipta.",
+      "teks": [
+        "Lapangkan Hati",
+        "Bersandar Pada-Nya"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdoa",
+      "sorot": "Bersandar"
+    },
+    {
+      "jenis": "penutup",
+      "narasi": "Malam ini, mari luangkan waktu sejenak untuk bersujud dan menumpahkan segala keluhmu.",
+      "teks": [
+        "Sujud Berserah",
+        "Tumpahkan Keluhmu"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "sujud",
+      "sorot": "Sujud"
+    }
+  ],
+  "hook": "Kalau kamu menyerah malam ini, kamu kehilangan kesempatan melihat bagaimana Allah menyelesaikan masalahmu.",
+  "label": "HIMPITAN HIDUP",
+  "judul": "Saat Beban Hidup Terasa Melampaui Batas",
+  "thumb": "JANGAN MENYERAH DULU",
+  "deskripsi": "Saat himpitan ekonomi terasa begitu berat, rasa cemas kerap mengaburkan ketenangan batin kita. Video ini mengajakmu untuk rehat sejenak, menata kembali hati, dan mengingat bahwa setiap ujian hidup ada akhirnya.",
+  "tag": [
+    "sabar menghadapi ujian",
+    "himpitan ekonomi",
+    "cara menenangkan hati",
+    "rezeki sempit",
+    "mengatasi cemas",
+    "kekuatan sabar",
+    "berserah diri",
+    "ketenangan jiwa",
+    "video islami",
+    "motivasi islami"
+  ],
+  "kueri": [
+    "cara menenangkan hati saat banyak masalah",
+    "doa dan sabar menghadapi kesulitan ekonomi",
+    "kenapa hidup terasa begitu berat dan sulit"
+  ],
+  "masalah_paket": [],
+  "hook_info": {
+    "teks": "Kalau kamu menyerah malam ini, kamu kehilangan kesempatan melihat bagaimana Allah menyelesaikan masalahmu.",
+    "skor": 43,
+    "panel": {
+      "spesifik": 32,
+      "menyapa": 96,
+      "taruhan": 22,
+      "penasaran": 41,
+      "ringkas": 90
+    },
+    "semua": [
+      [
+        "Kalau kamu menyerah malam ini, kamu kehilangan kesempatan melihat bagaimana Allah menyelesaikan masalahmu.",
+        43
+      ],
+      [
+        "Sekali kamu meragukan pertolongan-Nya, kamu mempertaruhkan seluruh ketenangan batin yang tersisa.",
+        41
+      ],
+      [
+        "Saat himpitan ekonomi datang, keputusasaan bisa merampas keyakinan yang sudah lama kamu jaga.",
+        34
+      ],
+      [
+        "Membiarkan rasa cemas menguasai pikiranmu bisa merenggut kedamaian hati yang paling berharga.",
+        32
+      ],
+      [
+        "Jangan sampai kesulitan uang hari ini membuatmu kehilangan sandaran terbaik dalam hidupmu.",
+        31
+      ]
+    ]
+  }
+}

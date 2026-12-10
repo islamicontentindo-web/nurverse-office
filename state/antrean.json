@@ -419,7 +419,7 @@
     {
       "pekan": "2026-W51",
       "gaya": "ilustrasi",
-      "status": "rencana",
+      "status": "menunggu_persetujuan",
       "percobaan": 0,
       "dibuat": "2026-12-09T13:41:52.981Z",
       "id": "2026-W51-U1",
@@ -434,7 +434,10 @@
           "al-baqarah:156"
         ],
         "hadis": []
-      }
+      },
+      "detik": 108,
+      "ytId": "a0Q0tb_sJeY",
+      "judul": "Saat Beban Hidup Terasa Melampaui Batas"
     },
     {
       "pekan": "2026-W51",

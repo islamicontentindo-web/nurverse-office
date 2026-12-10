@@ -18,11 +18,11 @@
     ]
   },
   "laila": {
-    "ringkasan": "12 naskah selesai.",
+    "ringkasan": "13 naskah selesai.",
     "angka": [
       {
         "label": "Panggilan LLM hari ini",
-        "nilai": "0/30"
+        "nilai": "2/30"
       }
     ]
   },
@@ -30,29 +30,30 @@
     "ringkasan": "Semua dalil yang tayang berasal dari sumber terverifikasi."
   },
   "nadia": {
-    "ringkasan": "1 video menunggu persetujuanmu.",
+    "ringkasan": "2 video menunggu persetujuanmu.",
     "menunggu": [
-      "Setujui: Cara Sabar Mengubah Beban Jadi Ketenangan"
+      "Setujui: Cara Sabar Mengubah Beban Jadi Ketenangan",
+      "Setujui: Saat Beban Hidup Terasa Melampaui Batas"
     ],
     "angka": [
       {
         "label": "Menunggu",
-        "nilai": "1 video"
+        "nilai": "2 video"
       }
     ]
   },
   "rafi": {
-    "ringkasan": "12 storyboard dibuat sesuai standar NURVERSE."
+    "ringkasan": "13 storyboard dibuat sesuai standar NURVERSE."
   },
   "salma": {
     "ringkasan": "Suara: id-ID-ArdiNeural. Ayat tidak dibacakan suara sintetis, hanya terjemahannya."
   },
   "dika": {
-    "ringkasan": "12 video sudah dirender.",
+    "ringkasan": "13 video sudah dirender.",
     "angka": [
       {
         "label": "Total render",
-        "nilai": "13 menit"
+        "nilai": "15 menit"
       }
     ]
   },

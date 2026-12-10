@@ -1,0 +1,332 @@
+{
+  "id": "2026-W51-U1",
+  "jenis": "utama",
+  "gaya": "ilustrasi",
+  "ukuran": [
+    1920,
+    1080
+  ],
+  "judul": "Saat Beban Hidup Terasa Melampaui Batas",
+  "thumb": "JANGAN MENYERAH DULU",
+  "adegan": [
+    {
+      "i": 0,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Jangan",
+      "caption": false,
+      "narasi": "Kalau kamu menyerah malam ini, kamu kehilangan kesempatan melihat bagaimana Allah menyelesaikan masalahmu.",
+      "teks": [
+        "Jangan Menyerah",
+        "Malam Ini"
+      ],
+      "hud": {
+        "label": "HIMPITAN HIDUP",
+        "baris": "SAAT BEBAN HIDUP TERASA MELAMP"
+      }
+    },
+    {
+      "i": 1,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Sesak",
+      "caption": false,
+      "narasi": "Tagihan menumpuk dan isi dompet menipis sering kali membuat dada terasa sesak.",
+      "teks": [
+        "Beban Menumpuk",
+        "Dada Terasa Sesak"
+      ]
+    },
+    {
+      "i": 2,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Berjuang",
+      "caption": false,
+      "narasi": "Kamu merasa sudah berjuang sekuat tenaga, tetapi hasilnya tetap terasa kurang.",
+      "teks": [
+        "Sudah Berjuang",
+        "Namun Terasa Kurang"
+      ]
+    },
+    {
+      "i": 3,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Wajar",
+      "caption": false,
+      "narasi": "Rasa lelah itu sangat manusiawi ketika semua pintu seakan tertutup rapat.",
+      "teks": [
+        "Lelah Itu Wajar",
+        "Saat Pintu Tertutup"
+      ]
+    },
+    {
+      "i": 4,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Rezeki",
+      "caption": false,
+      "narasi": "Namun ingatlah, sempitnya rezeki bukanlah tanda bahwa kamu sedang ditinggalkan.",
+      "teks": [
+        "Sempitnya Rezeki",
+        "Bukan Tanda Ditinggal"
+      ]
+    },
+    {
+      "i": 5,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "Hati",
+      "caption": false,
+      "narasi": "Terkadang, kesulitan hidup dihadirkan untuk membersihkan hati dari ketergantungan pada manusia.",
+      "teks": [
+        "Membersihkan Hati",
+        "Dari Ketergantungan"
+      ]
+    },
+    {
+      "i": 6,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Harta",
+      "caption": false,
+      "narasi": "Kekurangan harta dan ketakutan adalah ujian yang memang telah dijanjikan terjadi.",
+      "teks": [
+        "Kurangnya Harta",
+        "Sebagai Ujian Nyata"
+      ]
+    },
+    {
+      "i": 7,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Berserah",
+      "caption": false,
+      "narasi": "Kita mengakui bahwa diri ini dan seluruh urusan sepenuhnya milik Allah semata.",
+      "teks": [
+        "Berserah Diri",
+        "Kepada Pemilik Hidup"
+      ]
+    },
+    {
+      "i": 8,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Sabar",
+      "caption": false,
+      "narasi": "Sabar bukan berarti hanya diam tanpa usaha dan pasrah pada kepedihan.",
+      "teks": [
+        "Sabar Bukan Berarti",
+        "Diam Tanpa Usaha"
+      ]
+    },
+    {
+      "i": 9,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Melangkah",
+      "caption": false,
+      "narasi": "Sabar adalah menahan hati dari keluh kesah sambil terus melangkah mencari jalan.",
+      "teks": [
+        "Terus Melangkah",
+        "Di Tengah Luka"
+      ]
+    },
+    {
+      "i": 10,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Akhir",
+      "caption": false,
+      "narasi": "Allah tidak pernah menuntut hasil akhir yang serba mewah dari perjuanganmu.",
+      "teks": [
+        "Bukan Hasil Akhir",
+        "Yang Dituntut"
+      ]
+    },
+    {
+      "i": 11,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "Ketulusan",
+      "caption": false,
+      "narasi": "Yang dinilai adalah kesungguhan ikhtiar dan ketulusan hatimu dalam berserah diri.",
+      "teks": [
+        "Kesungguhan Usaha",
+        "Dan Ketulusan Hati"
+      ]
+    },
+    {
+      "i": 12,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Harapan",
+      "caption": false,
+      "narasi": "Hari esok selalu membawa takdir baru yang belum pernah kamu duga sebelumnya.",
+      "teks": [
+        "Harapan Baru",
+        "Di Hari Esok"
+      ]
+    },
+    {
+      "i": 13,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Berlalu",
+      "caption": false,
+      "narasi": "Beban ini tidak akan bertahan selamanya, karena badai pun selalu ada akhirnya.",
+      "teks": [
+        "Badai Kehidupan",
+        "Pasti Kan Berlalu"
+      ]
+    },
+    {
+      "i": 14,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "Tenangkan",
+      "caption": false,
+      "narasi": "Tarik napas perlahan dan lepaskan semua kecemasan yang memenuhi kepalamu saat ini.",
+      "teks": [
+        "Tenangkan Pikiran",
+        "Lepaskan Cemas"
+      ]
+    },
+    {
+      "i": 15,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Doa",
+      "caption": false,
+      "narasi": "Percayalah, tangan yang terangkat dalam doa tidak akan pernah kembali dengan sia-sia.",
+      "teks": [
+        "Doa Tak Pernah",
+        "Kembali Sia-Sia"
+      ]
+    },
+    {
+      "i": 16,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "Bersandar",
+      "caption": false,
+      "narasi": "Hatimu akan kembali lapang saat kamu meletakkan harapan hanya kepada Sang Pencipta.",
+      "teks": [
+        "Lapangkan Hati",
+        "Bersandar Pada-Nya"
+      ]
+    },
+    {
+      "i": 17,
+      "tipe": "penutup",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Sujud",
+      "caption": false,
+      "narasi": "Malam ini, mari luangkan waktu sejenak untuk bersujud dan menumpahkan segala keluhmu.",
+      "teks": [
+        "Sujud Berserah",
+        "Tumpahkan Keluhmu"
+      ],
+      "handle": "@nurverse"
+    }
+  ]
+}
