@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-10T01:54:26.568Z",
-    "agen": "nadia",
-    "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
-    "tingkat": "peringatan"
-  },
-  {
-    "t": "2026-12-10T01:54:26.568Z",
-    "agen": "nadia",
-    "teks": "2026-W51-U1 terunggah (menunggu_persetujuan), tayang 2026-12-18T09:00:00.000Z",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-10T01:54:26.692Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-10T01:54:26.694Z",
-    "agen": "tick",
-    "teks": "selesai dalam 609 detik",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-10T04:53:42.140Z",
     "agen": "tick",
     "teks": "denyut dimulai",
@@ -477,6 +453,30 @@
     "t": "2026-12-12T10:27:50.731Z",
     "agen": "tick",
     "teks": "selesai dalam 112 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-12T13:22:42.551Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-12T13:25:20.449Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 17719 | Expected ',' or ']' after array element in JSON at position 14731",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-12T13:25:20.634Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-12T13:25:20.636Z",
+    "agen": "tick",
+    "teks": "selesai dalam 158 detik",
     "tingkat": "info"
   }
 ]
