@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-10T01:46:55.563Z",
-    "agen": "laila",
-    "teks": "naskah utama: \"Saat Beban Hidup Terasa Melampaui Batas\"",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-10T01:50:26.397Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 15524 | The operation was aborted due to timeout",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-10T01:50:27.127Z",
-    "agen": "hasan",
-    "teks": "2026-W51-U1: dalil dibuang (tak terverifikasi): al-baqarah:155, al-baqarah:156",
-    "tingkat": "peringatan"
-  },
-  {
-    "t": "2026-12-10T01:51:17.859Z",
-    "agen": "dika",
-    "teks": "render 2026-W51-U1 (18 adegan)…",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-10T01:54:26.568Z",
     "agen": "nadia",
     "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
@@ -477,6 +453,30 @@
     "t": "2026-12-12T07:40:53.207Z",
     "agen": "tick",
     "teks": "selesai dalam 116 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-12T10:25:58.263Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-12T10:27:50.599Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 14031 | Expected ',' or ']' after array element in JSON at position 15421",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-12T10:27:50.729Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-12T10:27:50.731Z",
+    "agen": "tick",
+    "teks": "selesai dalam 112 detik",
     "tingkat": "info"
   }
 ]
