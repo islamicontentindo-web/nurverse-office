@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-13T01:48:51.294Z",
+  "diperbarui": "2026-12-13T04:56:24.077Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
@@ -7,7 +7,7 @@
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 14783 | Expected ',' or ']' after array element in JSON at position 14409"
+    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Expected ',' or ']' after array element in JSON at position 12698"
   ],
   "antrean": [
     {
@@ -139,6 +139,30 @@
   ],
   "log": [
     {
+      "t": "2026-12-13T04:56:24.074Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-13T04:56:23.959Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | Expected ',' or ']' after array element in JSON at position 12698",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-13T04:55:05.501Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-13T01:48:51.294Z",
+      "agen": "tick",
+      "teks": "selesai dalam 103 detik",
+      "tingkat": "info"
+    },
+    {
       "t": "2026-12-13T01:48:51.292Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
@@ -260,30 +284,6 @@
     },
     {
       "t": "2026-12-12T10:27:50.729Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-12T10:27:50.599Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 14031 | Expected ',' or ']' after array element in JSON at position 15421",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-12T10:25:58.263Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-12T07:40:53.207Z",
-      "agen": "tick",
-      "teks": "selesai dalam 116 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-12T07:40:53.205Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
       "tingkat": "info"
