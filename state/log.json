@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-12T04:37:23.972Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-12T04:39:25.017Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 15479 | Expected ',' or ']' after array element in JSON at position 13674",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-12T04:39:25.153Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-12T04:39:25.155Z",
-    "agen": "tick",
-    "teks": "selesai dalam 121 detik",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-12T07:38:56.776Z",
     "agen": "tick",
     "teks": "denyut dimulai",
@@ -477,6 +453,30 @@
     "t": "2026-12-14T13:59:22.207Z",
     "agen": "tick",
     "teks": "selesai dalam 92 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-14T16:43:54.989Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-14T16:47:55.004Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-14T16:47:55.150Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-14T16:47:55.152Z",
+    "agen": "tick",
+    "teks": "selesai dalam 240 detik",
     "tingkat": "info"
   }
 ]
