@@ -514,6 +514,101 @@
         ],
         "hadis": []
       }
+    },
+    {
+      "pekan": "2026-W52",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-16T11:42:08.850Z",
+      "id": "2026-W52-U1",
+      "jenis": "utama",
+      "slot": "2026-12-25T09:00:00.000Z",
+      "topik": "Isra Mi'raj dan Perjalanan Kewajiban Shalat",
+      "sudut": "Bagaimana perjalanan langit mengajarkan arti penting shalat sebagai hadiah langsung untuk menenangkan jiwa",
+      "formula": "pertanyaan-yang-tak-bisa-ditutup",
+      "dalil": {
+        "ayat": [
+          "al-isra:1"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W52",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-16T11:42:08.850Z",
+      "id": "2026-W52-S1",
+      "jenis": "short",
+      "slot": "2026-12-21T05:30:00.000Z",
+      "topik": "Muhasabah Diri di Bulan Rajab",
+      "sudut": "Kesalahan umum saat merasa ibadah sudah cukup padahal hati masih sering mengeluh",
+      "formula": "kesalahan-umum",
+      "dalil": {
+        "ayat": [
+          "al-hasyr:18"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W52",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-16T11:42:08.850Z",
+      "id": "2026-W52-S2",
+      "jenis": "short",
+      "slot": "2026-12-21T22:30:00.000Z",
+      "topik": "Doa dan Dzikir Harian",
+      "sudut": "Taruhan kehilangan jika melewatkan doa ketenangan hati di pagi dan petang",
+      "formula": "taruhan-kehilangan",
+      "dalil": {
+        "ayat": [
+          "ar-rad:28"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W52",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-16T11:42:08.850Z",
+      "id": "2026-W52-S3",
+      "jenis": "short",
+      "slot": "2026-12-23T11:30:00.000Z",
+      "topik": "Asmaul Husna",
+      "sudut": "Mengenal sifat Al-Latif (Maha Lembut) saat menghadapi hari-hari yang terasa berat",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "asy-syura:19"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W52",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-16T11:42:08.850Z",
+      "id": "2026-W52-S4",
+      "jenis": "short",
+      "slot": "2026-12-26T01:00:00.000Z",
+      "topik": "Adab dan Akhlak",
+      "sudut": "Mengapa ketenangan lisan mencerminkan kejernihan hati seorang muslim",
+      "formula": "pertanyaan-yang-tak-bisa-ditutup",
+      "dalil": {
+        "ayat": [
+          "qaf:18"
+        ],
+        "hadis": []
+      }
     }
   ]
 }

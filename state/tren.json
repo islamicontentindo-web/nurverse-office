@@ -1,76 +1,76 @@
 {
-  "dibuat": "2026-12-09T13:41:36.453Z",
-  "pekan": "2026-W50",
+  "dibuat": "2026-12-16T11:41:58.944Z",
+  "pekan": "2026-W51",
   "musim": {
-    "hijriah": "29 Jumadil Akhir 1448",
+    "hijriah": "7 Rajab 1448",
     "bulan_ini": [
-      "sabar dalam ujian"
+      "Isra Mi'raj (27 Rajab) dan shalat"
     ],
     "bulan_depan": [
-      "Isra Mi'raj (27 Rajab) dan shalat"
+      "menyambut Ramadan, Nisfu Sya'ban"
     ],
     "catatan": "Hari Jumat: tema Jumat/shalawat/sedekah selalu relevan."
   },
   "tren_id": [
-    "bank dunia",
-    "klasemen persebaya",
-    "dortmund vs inter",
-    "robert downey jr",
-    "daud yordan",
-    "fomc",
-    "xiaomi 18",
-    "borneo fc",
-    "isya hari ini",
-    "keuangan"
+    "hakim",
+    "persija vs madura united standings",
+    "tony stark",
+    "hasil liga 1",
+    "klasemen liga 1",
+    "liga jepang",
+    "j1",
+    "isl",
+    "patrick stewart",
+    "mobil"
   ],
   "outlier": [
     {
-      "judul": "\"Dia selamatkan anaknya, dibalas madu. Beruang saja tahu terima kasih. #muhasabah #vibes",
-      "kanal": "Bunda Zijul Edukasi",
-      "tayang": 2592407,
-      "median_kanal": 1553.5,
-      "kelipatan": 1668.8,
-      "umur_hari": 18
-    },
-    {
-      "judul": "#doaharian #shortvideo",
-      "kanal": "Sahabat Muslim",
-      "tayang": 3144469,
-      "median_kanal": 2884,
-      "kelipatan": 1090.3,
-      "umur_hari": 8
-    },
-    {
       "judul": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
       "kanal": "DRAMA POLITIK",
-      "tayang": 6114267,
-      "median_kanal": 23644,
-      "kelipatan": 258.6,
-      "umur_hari": 8
+      "tayang": 9069531,
+      "median_kanal": 6463,
+      "kelipatan": 1403.3,
+      "umur_hari": 15
     },
     {
-      "judul": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
-      "kanal": "GOSIP TANAH AIR ",
-      "tayang": 5066061,
-      "median_kanal": 25529,
-      "kelipatan": 198.4,
+      "judul": "Rumah Ramai Makhluk Halus? Baca Salam & Doa Ini! # #amalansunnah #yukberdoa #doaharian",
+      "kanal": "Doa Harian dan Amalan Islami",
+      "tayang": 2828055,
+      "median_kanal": 3046,
+      "kelipatan": 928.4,
+      "umur_hari": 3
+    },
+    {
+      "judul": "Semogabermanfaat#trending#motivasi#youtubeshorts#islam#dakwah#viralvidio#fypviral",
+      "kanal": "Nurul Hidayah",
+      "tayang": 3077390,
+      "median_kanal": 7086.5,
+      "kelipatan": 434.3,
       "umur_hari": 7
     },
     {
-      "judul": "i am Muslim, Alhamdulillah Iran 😱🫀🥹 #motivation​ #eidmubarak​ #allahuakbar​ #mashallahﷺ​  #eid​",
-      "kanal": "Game Challenge Hub YT",
-      "tayang": 3627904,
-      "median_kanal": 112438.5,
-      "kelipatan": 32.3,
-      "umur_hari": 7
+      "judul": "Selalu bermuhasabah diri #share #quotes #yukberdoa #lenteradoa #muhasabahdiri #muhasabah #muslim",
+      "kanal": "Muhammad Imam Perdana",
+      "tayang": 3864478,
+      "median_kanal": 41465.5,
+      "kelipatan": 93.2,
+      "umur_hari": 5
     },
     {
-      "judul": "kisah Hikmah: seorang pemuda miskin yang jadi terkenal",
-      "kanal": "Ismail attaki",
-      "tayang": 1355106,
-      "median_kanal": 50063,
-      "kelipatan": 27.1,
-      "umur_hari": 8
+      "judul": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "kanal": "POWER NEW",
+      "tayang": 3386492,
+      "median_kanal": 76599,
+      "kelipatan": 44.2,
+      "umur_hari": 4
+    },
+    {
+      "judul": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "kanal": "MOTIVASI KEHIDUPAN",
+      "tayang": 4849144,
+      "median_kanal": 835497.5,
+      "kelipatan": 5.8,
+      "umur_hari": 7
     }
   ],
   "catatan": []

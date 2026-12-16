@@ -1,15 +1,60 @@
 {
-  "diperbarui": "2026-12-15T22:58:52.925Z",
+  "diperbarui": "2026-12-16T11:42:23.321Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
-    "llm": 0,
+    "llm": 1,
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: The operation was aborted due to timeout | Expected ',' or ']' after array element in JSON at position 14799"
+    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ],
   "antrean": [
+    {
+      "id": "2026-W52-S4",
+      "jenis": "short",
+      "judul": "Adab dan Akhlak",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-26T01:00:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W52-S3",
+      "jenis": "short",
+      "judul": "Asmaul Husna",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-23T11:30:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W52-S2",
+      "jenis": "short",
+      "judul": "Doa dan Dzikir Harian",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-21T22:30:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W52-S1",
+      "jenis": "short",
+      "judul": "Muhasabah Diri di Bulan Rajab",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-21T05:30:00.000Z",
+      "ytId": null
+    },
+    {
+      "id": "2026-W52-U1",
+      "jenis": "utama",
+      "judul": "Isra Mi'raj dan Perjalanan Kewajiban Shalat",
+      "status": "rencana",
+      "label": "direncanakan",
+      "slot": "2026-12-25T09:00:00.000Z",
+      "ytId": null
+    },
     {
       "id": "2026-W51-S4",
       "jenis": "short",
@@ -90,54 +135,45 @@
       "label": "direncanakan",
       "slot": "2026-12-07T05:30:00.000Z",
       "ytId": null
-    },
-    {
-      "id": "2026-W50-U1",
-      "jenis": "utama",
-      "judul": "Cara Sabar Mengubah Beban Jadi Ketenangan",
-      "status": "menunggu_persetujuan",
-      "label": "menunggu persetujuanmu",
-      "slot": "2026-12-11T09:00:00.000Z",
-      "ytId": "1lsykEwUhcI"
-    },
-    {
-      "id": "2026-W49-S4",
-      "jenis": "short",
-      "judul": "Sabar dalam ujian",
-      "status": "rencana",
-      "label": "direncanakan",
-      "slot": "2026-12-05T01:00:00.000Z",
-      "ytId": null
-    },
-    {
-      "id": "2026-W49-S3",
-      "jenis": "short",
-      "judul": "Sabar dalam ujian",
-      "status": "rencana",
-      "label": "direncanakan",
-      "slot": "2026-12-02T11:30:00.000Z",
-      "ytId": null
-    },
-    {
-      "id": "2026-W49-S2",
-      "jenis": "short",
-      "judul": "Sabar dalam ujian",
-      "status": "rencana",
-      "label": "direncanakan",
-      "slot": "2026-11-30T22:30:00.000Z",
-      "ytId": null
-    },
-    {
-      "id": "2026-W49-S1",
-      "jenis": "short",
-      "judul": "Sabar dalam ujian",
-      "status": "rencana",
-      "label": "direncanakan",
-      "slot": "2026-11-30T05:30:00.000Z",
-      "ytId": null
     }
   ],
   "log": [
+    {
+      "t": "2026-12-16T11:42:23.320Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T11:42:23.081Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-16T11:42:08.850Z",
+      "agen": "bima",
+      "teks": "rencana 2026-W52: \"Isra Mi'raj dan Perjalanan Kewajiban Shalat\" + 4 short",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T11:42:03.958Z",
+      "agen": "tara",
+      "teks": "riset selesai: 6 outlier, 10 tren ID",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T11:41:58.942Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-15T22:58:52.925Z",
+      "agen": "tick",
+      "teks": "selesai dalam 163 detik",
+      "tingkat": "info"
+    },
     {
       "t": "2026-12-15T22:58:52.923Z",
       "agen": "fikri",
@@ -250,42 +286,6 @@
       "t": "2026-12-14T16:43:54.989Z",
       "agen": "tick",
       "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T13:59:22.207Z",
-      "agen": "tick",
-      "teks": "selesai dalam 92 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T13:59:22.203Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T13:59:22.050Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-14T13:57:49.752Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T11:01:34.453Z",
-      "agen": "tick",
-      "teks": "selesai dalam 220 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T11:01:34.451Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
       "tingkat": "info"
     }
   ]
