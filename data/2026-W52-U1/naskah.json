@@ -1,0 +1,355 @@
+{
+  "adegan": [
+    {
+      "jenis": "renungan",
+      "narasi": "Bagaimana jika rasa lelah yang kamu pikul hari ini, sebenarnya hanya butuh jeda lima waktu?",
+      "teks": [
+        "PANGGILAN DARI",
+        "PUNCAK LANGIT"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "berdiri",
+      "sorot": "LANGIT",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Malam itu bukan sekadar perjalanan biasa, melainkan peristiwa agung yang penuh dengan hikmah mendalam.",
+      "teks": [
+        "BUKAN PERJALANAN",
+        "BIASA"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "AGUNG",
+      "prop": []
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sebelum perjalanan itu bermula, duka yang teramat dalam sempat menyelimuti hari-hari yang begitu berat.",
+      "teks": [
+        "DUKA YANG",
+        "TERAMAT DALAM"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "duduk",
+      "sorot": "DUKA",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Kehilangan penopang dakwah dan penolakan yang pedih membuat bumi terasa begitu sempit dan menyesakkan.",
+      "teks": [
+        "BUMI TERASA",
+        "BEGITU SEMPIT"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "SEMPIT",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Lalu undangan terindah tiba, mengangkat jiwa melintasi batas langit untuk menghadap Sang Maha Pencipta.",
+      "teks": [
+        "UNDANGAN TERINDAH",
+        "TIBA"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "UNDANGAN",
+      "prop": []
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Di tempat tertinggi itu, sebuah amanah diberikan secara langsung tanpa melalui perantara malaikat.",
+      "teks": [
+        "DIBERIKAN SECARA",
+        "LANGSUNG"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "kosong",
+      "sorot": "LANGSUNG",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Amanah istimewa itu adalah perintah shalat, perjumpaan rahasia antara seorang hamba dan Tuhannya.",
+      "teks": [
+        "PERTEMUAN RAHASIA",
+        "KITA"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "berdiri",
+      "sorot": "RAHASIA",
+      "prop": [
+        "saf"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Jika ibadah lain ditetapkan di bumi, shalat dijemput langsung ke tempat yang paling suci.",
+      "teks": [
+        "DIJEMPUT DI",
+        "TEMPAT SUCI"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdoa",
+      "sorot": "SUCI",
+      "prop": []
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Ini bukan tentang beban yang memberatkan, melainkan hadiah kasih sayang untuk memulihkan jiwa.",
+      "teks": [
+        "BUKAN BEBAN",
+        "TETAPI HADIAH"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "duduk",
+      "sorot": "HADIAH",
+      "prop": []
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Saat hidupmu terasa buntu dan melelahkan, ke manakah biasanya kamu mencari tempat untuk beristirahat?",
+      "teks": [
+        "KE MANA KAMU",
+        "BERISTIRAHAT?"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "BERISTIRAHAT",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sering kali kita lupa bahwa shalat adalah pintu darurat untuk meredakan gemuruh di dada.",
+      "teks": [
+        "PINTU DARURAT",
+        "JIWA"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "sholat",
+      "sorot": "TENANG",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Saat berdiri menghadap-Nya, kamu sedang melepaskan segala beban dunia yang menumpuk di pundakmu.",
+      "teks": [
+        "LEPASKAN BEBAN",
+        "DUNIA"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "berdiri",
+      "sorot": "LEPASKAN",
+      "prop": [
+        "saf"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Ketika ruku membungkuk, kamu belajar menundukkan rasa cemas di hadapan Sang Pemilik Kehidupan.",
+      "teks": [
+        "TUNDUKKAN SEMUA",
+        "RASA CEMAS"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "ruku",
+      "sorot": "CEMAS",
+      "prop": []
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Dan saat keningmu menyentuh bumi, itulah titik terdekat antara jiwamu dengan langit tertinggi.",
+      "teks": [
+        "TITIK TERDEKAT",
+        "DENGAN LANGIT"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "sujud",
+      "sorot": "TERDEKAT",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Bumi mungkin terasa sempit bagimu, namun sujud selalu memberi ruang yang sangat lapang.",
+      "teks": [
+        "SUJUD MEMBERI",
+        "RUANG LAPANG"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "sujud",
+      "sorot": "LAPANG",
+      "prop": []
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Shalat adalah cara Allah mengundangmu naik setiap hari, keluar sejenak dari kerumitan dunia.",
+      "teks": [
+        "UNDANGAN NAIK",
+        "SETIAP HARI"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "duduk",
+      "sorot": "NAIK",
+      "prop": []
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Lima kali sehari, kamu diberi ruang aman untuk mencurahkan semua keresahan tanpa dihakimi.",
+      "teks": [
+        "CURAHKAN TANPA",
+        "DIHAKIMI"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "berdoa",
+      "sorot": "CURAHKAN",
+      "prop": []
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Mungkin selama ini shalat terasa hambar karena kita menganggapnya kewajiban, bukan sebuah temu rindu.",
+      "teks": [
+        "SEBUAH TEMU",
+        "RINDU"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "tunduk",
+      "sorot": "RINDU",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Padahal di setiap takbir, tersimpan kedamaian yang selama ini kamu cari ke mana-mana.",
+      "teks": [
+        "TEMUKAN DAMAI",
+        "YANG HILANG"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "duduk",
+      "sorot": "DAMAI",
+      "prop": []
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Ingatlah perjalanan langit itu setiap kali hatimu mulai merasa rapuh dan kehilangan arah.",
+      "teks": [
+        "INGAT KEMBALI",
+        "SAAT RAPUH"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "berdiri",
+      "sorot": "RAPUH",
+      "prop": [
+        "saf"
+      ]
+    },
+    {
+      "jenis": "penutup",
+      "narasi": "Mulai hari ini, mari temui Rabbmu dalam shalat dengan hati yang rindu, bukan terpaksa.",
+      "teks": [
+        "SAMBUT DENGAN",
+        "HATI RINDU"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdoa",
+      "sorot": "RINDU",
+      "prop": []
+    }
+  ],
+  "hook": "Bagaimana jika rasa lelah yang kamu pikul hari ini, sebenarnya hanya butuh jeda lima waktu?",
+  "label": "PENENANG JIWA",
+  "judul": "Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa",
+  "thumb": "HADIAH DARI LANGIT",
+  "deskripsi": "Peristiwa Isra Mi'raj menyimpan rahasia besar tentang mengapa ibadah shalat dijemput langsung melintasi langit. Di balik perintah lima waktu, tersimpan hadiah penuh kasih untuk menenangkan jiwa yang letih menghadapi dunia. Mari menyelami kembali makna sujud sebagai ruang perjumpaan yang menenteramkan.",
+  "tag": [
+    "isra miraj",
+    "makna shalat",
+    "penenang hati",
+    "renungan islam",
+    "perjalanan langit",
+    "ibadah shalat",
+    "motivasi hijrah",
+    "ketenangan jiwa",
+    "nurverse",
+    "kisah islami"
+  ],
+  "kueri": [
+    "kenapa sholat dijemput ke langit",
+    "makna sholat dalam isra miraj",
+    "cara agar sholat menenangkan hati"
+  ],
+  "masalah_paket": [],
+  "hook_info": {
+    "teks": "Bagaimana jika rasa lelah yang kamu pikul hari ini, sebenarnya hanya butuh jeda lima waktu?",
+    "skor": 44,
+    "panel": {
+      "spesifik": 26,
+      "menyapa": 76,
+      "taruhan": 22,
+      "penasaran": 76,
+      "ringkas": 90
+    },
+    "semua": [
+      [
+        "Bagaimana jika rasa lelah yang kamu pikul hari ini, sebenarnya hanya butuh jeda lima waktu?",
+        44
+      ],
+      [
+        "Pernahkah kamu berpikir, mengapa perintah shalat harus dijemput langsung melintasi tujuh lapis langit?",
+        43
+      ],
+      [
+        "Pernahkah kamu merasa shalatmu hampa, padahal ia diturunkan sebagai obat paling berharga dari langit?",
+        43
+      ],
+      [
+        "Kalau shalat itu beban, mengapa Allah memberikannya saat Nabi sedang berada di titik terendah hidupnya?",
+        38
+      ],
+      [
+        "Mengapa semua perintah diwahyukan di bumi, kecuali satu panggilan yang mengharuskan perjalanan menembus langit?",
+        37
+      ]
+    ]
+  }
+}

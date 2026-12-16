@@ -18,11 +18,11 @@
     ]
   },
   "laila": {
-    "ringkasan": "13 naskah selesai.",
+    "ringkasan": "14 naskah selesai.",
     "angka": [
       {
         "label": "Panggilan LLM hari ini",
-        "nilai": "1/30"
+        "nilai": "2/30"
       }
     ]
   },
@@ -30,10 +30,11 @@
     "ringkasan": "Semua dalil yang tayang berasal dari sumber terverifikasi."
   },
   "nadia": {
-    "ringkasan": "2 video menunggu persetujuanmu.",
+    "ringkasan": "3 video menunggu persetujuanmu.",
     "menunggu": [
       "Setujui: Cara Sabar Mengubah Beban Jadi Ketenangan",
-      "Setujui: Saat Beban Hidup Terasa Melampaui Batas"
+      "Setujui: Saat Beban Hidup Terasa Melampaui Batas",
+      "Setujui: Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa"
     ],
     "mendesak": [
       "Jadwal tayang <24 jam: Cara Sabar Mengubah Beban Jadi Ketenangan"
@@ -41,22 +42,22 @@
     "angka": [
       {
         "label": "Menunggu",
-        "nilai": "2 video"
+        "nilai": "3 video"
       }
     ]
   },
   "rafi": {
-    "ringkasan": "13 storyboard dibuat sesuai standar NURVERSE."
+    "ringkasan": "14 storyboard dibuat sesuai standar NURVERSE."
   },
   "salma": {
     "ringkasan": "Suara: id-ID-ArdiNeural. Ayat tidak dibacakan suara sintetis, hanya terjemahannya."
   },
   "dika": {
-    "ringkasan": "13 video sudah dirender.",
+    "ringkasan": "14 video sudah dirender.",
     "angka": [
       {
         "label": "Total render",
-        "nilai": "15 menit"
+        "nilai": "18 menit"
       }
     ]
   },

@@ -518,7 +518,7 @@
     {
       "pekan": "2026-W52",
       "gaya": "ilustrasi",
-      "status": "rencana",
+      "status": "menunggu_persetujuan",
       "percobaan": 0,
       "dibuat": "2026-12-16T11:42:08.850Z",
       "id": "2026-W52-U1",
@@ -532,7 +532,10 @@
           "al-isra:1"
         ],
         "hadis": []
-      }
+      },
+      "detik": 141,
+      "ytId": "tiRKZIirJ9g",
+      "judul": "Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa"
     },
     {
       "pekan": "2026-W52",

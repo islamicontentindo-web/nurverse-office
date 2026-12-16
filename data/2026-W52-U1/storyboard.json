@@ -1,0 +1,395 @@
+{
+  "id": "2026-W52-U1",
+  "jenis": "utama",
+  "gaya": "ilustrasi",
+  "ukuran": [
+    1920,
+    1080
+  ],
+  "judul": "Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa",
+  "thumb": "HADIAH DARI LANGIT",
+  "adegan": [
+    {
+      "i": 0,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "LANGIT",
+      "caption": false,
+      "narasi": "Bagaimana jika rasa lelah yang kamu pikul hari ini, sebenarnya hanya butuh jeda lima waktu?",
+      "teks": [
+        "PANGGILAN DARI",
+        "PUNCAK LANGIT"
+      ],
+      "hud": {
+        "label": "PENENANG JIWA",
+        "baris": "MENGAPA SHALAT DIJEMPUT KE LAN"
+      }
+    },
+    {
+      "i": 1,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "AGUNG",
+      "caption": false,
+      "narasi": "Malam itu bukan sekadar perjalanan biasa, melainkan peristiwa agung yang penuh dengan hikmah mendalam.",
+      "teks": [
+        "BUKAN PERJALANAN",
+        "BIASA"
+      ]
+    },
+    {
+      "i": 2,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "DUKA",
+      "caption": false,
+      "narasi": "Sebelum perjalanan itu bermula, duka yang teramat dalam sempat menyelimuti hari-hari yang begitu berat.",
+      "teks": [
+        "DUKA YANG",
+        "TERAMAT DALAM"
+      ]
+    },
+    {
+      "i": 3,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "SEMPIT",
+      "caption": false,
+      "narasi": "Kehilangan penopang dakwah dan penolakan yang pedih membuat bumi terasa begitu sempit dan menyesakkan.",
+      "teks": [
+        "BUMI TERASA",
+        "BEGITU SEMPIT"
+      ]
+    },
+    {
+      "i": 4,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "UNDANGAN",
+      "caption": false,
+      "narasi": "Lalu undangan terindah tiba, mengangkat jiwa melintasi batas langit untuk menghadap Sang Maha Pencipta.",
+      "teks": [
+        "UNDANGAN TERINDAH",
+        "TIBA"
+      ]
+    },
+    {
+      "i": 5,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [],
+      "sorot": "LANGSUNG",
+      "caption": false,
+      "narasi": "Di tempat tertinggi itu, sebuah amanah diberikan secara langsung tanpa melalui perantara malaikat.",
+      "teks": [
+        "DIBERIKAN SECARA",
+        "LANGSUNG"
+      ]
+    },
+    {
+      "i": 6,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "RAHASIA",
+      "caption": false,
+      "narasi": "Amanah istimewa itu adalah perintah shalat, perjumpaan rahasia antara seorang hamba dan Tuhannya.",
+      "teks": [
+        "PERTEMUAN RAHASIA",
+        "KITA"
+      ]
+    },
+    {
+      "i": 7,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "SUCI",
+      "caption": false,
+      "narasi": "Jika ibadah lain ditetapkan di bumi, shalat dijemput langsung ke tempat yang paling suci.",
+      "teks": [
+        "DIJEMPUT DI",
+        "TEMPAT SUCI"
+      ]
+    },
+    {
+      "i": 8,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "HADIAH",
+      "caption": false,
+      "narasi": "Ini bukan tentang beban yang memberatkan, melainkan hadiah kasih sayang untuk memulihkan jiwa.",
+      "teks": [
+        "BUKAN BEBAN",
+        "TETAPI HADIAH"
+      ]
+    },
+    {
+      "i": 9,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "BERISTIRAHAT",
+      "caption": false,
+      "narasi": "Saat hidupmu terasa buntu dan melelahkan, ke manakah biasanya kamu mencari tempat untuk beristirahat?",
+      "teks": [
+        "KE MANA KAMU",
+        "BERISTIRAHAT?"
+      ]
+    },
+    {
+      "i": 10,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "sholat"
+      ],
+      "sorot": "TENANG",
+      "caption": false,
+      "narasi": "Sering kali kita lupa bahwa shalat adalah pintu darurat untuk meredakan gemuruh di dada.",
+      "teks": [
+        "PINTU DARURAT",
+        "JIWA"
+      ]
+    },
+    {
+      "i": 11,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "LEPASKAN",
+      "caption": false,
+      "narasi": "Saat berdiri menghadap-Nya, kamu sedang melepaskan segala beban dunia yang menumpuk di pundakmu.",
+      "teks": [
+        "LEPASKAN BEBAN",
+        "DUNIA"
+      ]
+    },
+    {
+      "i": 12,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "CEMAS",
+      "caption": false,
+      "narasi": "Ketika ruku membungkuk, kamu belajar menundukkan rasa cemas di hadapan Sang Pemilik Kehidupan.",
+      "teks": [
+        "TUNDUKKAN SEMUA",
+        "RASA CEMAS"
+      ]
+    },
+    {
+      "i": 13,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "TERDEKAT",
+      "caption": false,
+      "narasi": "Dan saat keningmu menyentuh bumi, itulah titik terdekat antara jiwamu dengan langit tertinggi.",
+      "teks": [
+        "TITIK TERDEKAT",
+        "DENGAN LANGIT"
+      ]
+    },
+    {
+      "i": 14,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "LAPANG",
+      "caption": false,
+      "narasi": "Bumi mungkin terasa sempit bagimu, namun sujud selalu memberi ruang yang sangat lapang.",
+      "teks": [
+        "SUJUD MEMBERI",
+        "RUANG LAPANG"
+      ]
+    },
+    {
+      "i": 15,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "NAIK",
+      "caption": false,
+      "narasi": "Shalat adalah cara Allah mengundangmu naik setiap hari, keluar sejenak dari kerumitan dunia.",
+      "teks": [
+        "UNDANGAN NAIK",
+        "SETIAP HARI"
+      ]
+    },
+    {
+      "i": 16,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "CURAHKAN",
+      "caption": false,
+      "narasi": "Lima kali sehari, kamu diberi ruang aman untuk mencurahkan semua keresahan tanpa dihakimi.",
+      "teks": [
+        "CURAHKAN TANPA",
+        "DIHAKIMI"
+      ]
+    },
+    {
+      "i": 17,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "RINDU",
+      "caption": false,
+      "narasi": "Mungkin selama ini shalat terasa hambar karena kita menganggapnya kewajiban, bukan sebuah temu rindu.",
+      "teks": [
+        "SEBUAH TEMU",
+        "RINDU"
+      ]
+    },
+    {
+      "i": 18,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "DAMAI",
+      "caption": false,
+      "narasi": "Padahal di setiap takbir, tersimpan kedamaian yang selama ini kamu cari ke mana-mana.",
+      "teks": [
+        "TEMUKAN DAMAI",
+        "YANG HILANG"
+      ]
+    },
+    {
+      "i": 19,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "RAPUH",
+      "caption": false,
+      "narasi": "Ingatlah perjalanan langit itu setiap kali hatimu mulai merasa rapuh dan kehilangan arah.",
+      "teks": [
+        "INGAT KEMBALI",
+        "SAAT RAPUH"
+      ]
+    },
+    {
+      "i": 20,
+      "tipe": "penutup",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "RINDU",
+      "caption": false,
+      "narasi": "Mulai hari ini, mari temui Rabbmu dalam shalat dengan hati yang rindu, bukan terpaksa.",
+      "teks": [
+        "SAMBUT DENGAN",
+        "HATI RINDU"
+      ],
+      "handle": "@nurverse"
+    }
+  ]
+}

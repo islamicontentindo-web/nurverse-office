@@ -1,13 +1,13 @@
 {
-  "diperbarui": "2026-12-16T11:42:23.321Z",
+  "diperbarui": "2026-12-16T21:09:11.270Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
-    "llm": 1,
+    "llm": 2,
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "naskah: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 13104 | Expected ',' or ']' after array element in JSON at position 12989"
   ],
   "antrean": [
     {
@@ -49,11 +49,11 @@
     {
       "id": "2026-W52-U1",
       "jenis": "utama",
-      "judul": "Isra Mi'raj dan Perjalanan Kewajiban Shalat",
-      "status": "rencana",
-      "label": "direncanakan",
+      "judul": "Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa",
+      "status": "menunggu_persetujuan",
+      "label": "menunggu persetujuanmu",
       "slot": "2026-12-25T09:00:00.000Z",
-      "ytId": null
+      "ytId": "tiRKZIirJ9g"
     },
     {
       "id": "2026-W51-S4",
@@ -138,6 +138,60 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-12-16T21:09:11.268Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T21:09:11.155Z",
+      "agen": "nadia",
+      "teks": "2026-W52-U1 terunggah (menunggu_persetujuan), tayang 2026-12-25T09:00:00.000Z",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T21:09:11.154Z",
+      "agen": "nadia",
+      "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
+      "tingkat": "peringatan"
+    },
+    {
+      "t": "2026-12-16T21:05:19.387Z",
+      "agen": "dika",
+      "teks": "render 2026-W52-U1 (21 adegan)…",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T21:03:30.794Z",
+      "agen": "hasan",
+      "teks": "2026-W52-U1: dalil dibuang (tak terverifikasi): al-isra:1",
+      "tingkat": "peringatan"
+    },
+    {
+      "t": "2026-12-16T21:03:20.532Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 13104 | Expected ',' or ']' after array element in JSON at position 12989",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-16T21:00:49.319Z",
+      "agen": "laila",
+      "teks": "naskah utama: \"Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa\"",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T20:59:49.804Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-16T11:42:23.322Z",
+      "agen": "tick",
+      "teks": "selesai dalam 24 detik",
+      "tingkat": "info"
+    },
     {
       "t": "2026-12-16T11:42:23.320Z",
       "agen": "fikri",
@@ -233,60 +287,6 @@
       "agen": "laila",
       "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 16651 | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
       "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-14T22:11:38.774Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T19:31:56.116Z",
-      "agen": "tick",
-      "teks": "selesai dalam 151 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T19:31:56.114Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T19:31:56.000Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 14532 | Expected ',' or ']' after array element in JSON at position 14142",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-14T19:29:25.202Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T16:47:55.152Z",
-      "agen": "tick",
-      "teks": "selesai dalam 240 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T16:47:55.150Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-14T16:47:55.004Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-14T16:43:54.989Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
     }
   ]
 }
