@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-13T10:35:55.256Z",
-    "agen": "tick",
-    "teks": "selesai dalam 173 detik",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-13T13:26:35.630Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-13T13:28:16.803Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 12063 | Expected ',' or ']' after array element in JSON at position 14232",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-13T13:28:16.910Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-13T13:28:16.912Z",
     "agen": "tick",
     "teks": "selesai dalam 101 detik",
@@ -477,6 +453,30 @@
     "t": "2026-12-17T09:41:53.329Z",
     "agen": "tick",
     "teks": "selesai dalam 124 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-17T17:53:37.282Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-17T17:56:19.239Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 11614 | Expected ',' or ']' after array element in JSON at position 13393",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-17T17:56:19.399Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-17T17:56:19.403Z",
+    "agen": "tick",
+    "teks": "selesai dalam 162 detik",
     "tingkat": "info"
   }
 ]
