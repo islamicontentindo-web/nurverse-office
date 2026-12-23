@@ -1,0 +1,345 @@
+{
+  "adegan": [
+    {
+      "jenis": "renungan",
+      "narasi": "Kamu memikul terlalu banyak urusan bumi sampai lupa ada langit tempat mengadukan segalanya.",
+      "teks": [
+        "Kehilangan Tempat",
+        "Beristirahat"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "Beristirahat",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Setiap hari kamu berlari mengejar harapan, namun dadamu terasa makin sempit dan sunyi.",
+      "teks": [
+        "Dada yang Terasa",
+        "Makin Sempit"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "berdiri",
+      "sorot": "Sempit",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Perjalanan malam yang agung itu hadir setelah tahun yang penuh duka bagi Rasulullah.",
+      "teks": [
+        "Hadir Setelah",
+        "Duka Terdalam"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "tunduk",
+      "sorot": "Duka",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Langit tidak membiarkan hamba yang terluka sendirian memikul beratnya kepedihan dunia.",
+      "teks": [
+        "Langit Menguatkan",
+        "Jiwa yang Terluka"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "Menguatkan",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Di puncak mi'raj, sebuah hadiah paling berharga diturunkan untuk menjaga hati kita.",
+      "teks": [
+        "Hadiah Berharga",
+        "Untuk Hatimu"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "kosong",
+      "sorot": "Hadiah",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Bukan tugas yang menekan, shalat adalah ruang perjumpaan terindah antara hamba dan Rabb-nya.",
+      "teks": [
+        "Ruang Perjumpaan",
+        "Paling Indah"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdoa",
+      "sorot": "Perjumpaan",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Perintah shalat diturunkan langsung di langit, saat bumi terasa terlalu sesak ditinggali.",
+      "teks": [
+        "Ketika Bumi",
+        "Terasa Terlalu Sesak"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "duduk",
+      "sorot": "Sesak",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Maka shalat sesungguhnya adalah undangan terbuka untuk jeda dari bisingnya dunia.",
+      "teks": [
+        "Undangan Rehat",
+        "Dari Bising Dunia"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "berdiri",
+      "sorot": "Rehat",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Saat kedua tanganmu terangkat bertakbir, kamu sedang melempar seluruh beban ke belakang.",
+      "teks": [
+        "Lepaskan Beban",
+        "Dalam Takbir"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "sholat",
+      "sorot": "Lepaskan",
+      "prop": [
+        "saf"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Dunia yang tadinya tampak raksasa, seketika mengecil saat kebesaran Allah kau akui.",
+      "teks": [
+        "Dunia Mengecil",
+        "Di Hadapan-Nya"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "Mengecil",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Khusyuk bukanlah hilangnya pikiran, melainkan kembalinya hatimu yang tersesat menuju pulang.",
+      "teks": [
+        "Kembalinya Hati",
+        "Menuju Pulang"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "tunduk",
+      "sorot": "Pulang",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Ketika punggungmu merunduk dalam ruku, kesombongan dan rasa cemas ikut runtuh perlahan.",
+      "teks": [
+        "Runtuhkan Cemas",
+        "Saat Ruku"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "ruku",
+      "sorot": "Runtuhkan",
+      "prop": [
+        "saf"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Dan saat keningmu menyentuh tanah, kamu berada di tempat yang paling mulia.",
+      "teks": [
+        "Paling Dekat",
+        "Saat Bersujud"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "sujud",
+      "sorot": "Dekat",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Di atas sajadah hening, kamu bebas menumpahkan air mata tanpa takut dihakimi.",
+      "teks": [
+        "Menangis Tanpa",
+        "Takut Dihakimi"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "sujud",
+      "sorot": "Menangis",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Masalahmu mungkin belum selesai, tetapi pundak batinmu telah diberi kekuatan baru.",
+      "teks": [
+        "Pundak Batin",
+        "Dikuatkan Kembali"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "duduk",
+      "sorot": "Dikuatkan",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Setiap adzan berkumandang, itulah saatnya mi'raj kecil bagi hatimu yang letih.",
+      "teks": [
+        "Mi'raj Kecil",
+        "Bagi Jiwa Letih"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "berdoa",
+      "sorot": "Letih",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Jangan lagi melihat shalat sebagai deretan kewajiban yang menyita waktu sempitmu.",
+      "teks": [
+        "Bukan Sekadar",
+        "Gugur Kewajiban"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "berdiri",
+      "sorot": "Bukan",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Pandanglah ia sebagai jeda penuh kasih, saat Penciptamu rindu mendengar keluh kesahmu.",
+      "teks": [
+        "Jeda Kasih",
+        "Mendengar Keluhmu"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "duduk",
+      "sorot": "Kasih",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "penutup",
+      "narasi": "Mulai hari ini, hamparkan sajadahmu dan jadikan setiap sujud tempat jiwamu pulang.",
+      "teks": [
+        "Jadikan Sujud",
+        "Tempatmu Pulang"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "sujud",
+      "sorot": "Pulang",
+      "prop": [
+        "saf"
+      ]
+    }
+  ],
+  "hook": "Kamu memikul terlalu banyak urusan bumi sampai lupa ada langit tempat mengadukan segalanya.",
+  "label": "MI'RAJ HATI",
+  "judul": "Saat Jiwa Lelah: Menemukan Mi'raj dalam Shalat",
+  "thumb": "TEMPAT JIWAMU PULANG",
+  "deskripsi": "Ketika beban dunia terasa begitu berat menghimpit dada, ke mana hatimu mencari tempat bersandar? Video ini mengajakmu menyelami hikmah agung Isra Mi'raj dan menemukan kembali ketenangan sejati di balik panggilan shalat.",
+  "tag": [
+    "isra miraj",
+    "hikmah shalat",
+    "shalat khusyuk",
+    "penenang hati",
+    "jiwa lelah",
+    "nasihat islami",
+    "motivasi islam",
+    "renungan malam",
+    "ketenangan jiwa",
+    "nurverse"
+  ],
+  "kueri": [
+    "hikmah isra miraj penenang jiwa",
+    "shalat tempat istirahat hati lelah",
+    "cara menemukan ketenangan dalam shalat"
+  ],
+  "masalah_paket": [],
+  "hook_info": {
+    "teks": "Kamu memikul terlalu banyak urusan bumi sampai lupa ada langit tempat mengadukan segalanya.",
+    "skor": 48,
+    "panel": {
+      "spesifik": 34,
+      "menyapa": 76,
+      "taruhan": 48,
+      "penasaran": 41,
+      "ringkas": 90
+    },
+    "semua": [
+      [
+        "Kamu memikul terlalu banyak urusan bumi sampai lupa ada langit tempat mengadukan segalanya.",
+        48
+      ],
+      [
+        "Kamu tidak sedang kehabisan energi, kamu hanya kehilangan tempat beristirahat yang sesungguhnya.",
+        43
+      ],
+      [
+        "Rasa lelahmu takkan tuntas sebelum kamu belajar menumpahkan segalanya dalam sujud yang tenang.",
+        42
+      ],
+      [
+        "Beban hidupmu terasa mencekik bukan karena dunia terlalu kejam, melainkan jiwamu lupa pulang.",
+        39
+      ],
+      [
+        "Saat dunia menekan dadamu tanpa henti, shalat hadir bukan untuk menambah berat langkahmu.",
+        34
+      ]
+    ]
+  }
+}

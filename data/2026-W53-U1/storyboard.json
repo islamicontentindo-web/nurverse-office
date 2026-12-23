@@ -1,0 +1,377 @@
+{
+  "id": "2026-W53-U1",
+  "jenis": "utama",
+  "gaya": "ilustrasi",
+  "ukuran": [
+    1920,
+    1080
+  ],
+  "judul": "Saat Jiwa Lelah: Menemukan Mi'raj dalam Shalat",
+  "thumb": "TEMPAT JIWAMU PULANG",
+  "adegan": [
+    {
+      "i": 0,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Beristirahat",
+      "caption": false,
+      "narasi": "Kamu memikul terlalu banyak urusan bumi sampai lupa ada langit tempat mengadukan segalanya.",
+      "teks": [
+        "Kehilangan Tempat",
+        "Beristirahat"
+      ],
+      "hud": {
+        "label": "MI'RAJ HATI",
+        "baris": "SAAT JIWA LELAH: MENEMUKAN MI'"
+      }
+    },
+    {
+      "i": 1,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Sempit",
+      "caption": false,
+      "narasi": "Setiap hari kamu berlari mengejar harapan, namun dadamu terasa makin sempit dan sunyi.",
+      "teks": [
+        "Dada yang Terasa",
+        "Makin Sempit"
+      ]
+    },
+    {
+      "i": 2,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Duka",
+      "caption": false,
+      "narasi": "Perjalanan malam yang agung itu hadir setelah tahun yang penuh duka bagi Rasulullah.",
+      "teks": [
+        "Hadir Setelah",
+        "Duka Terdalam"
+      ]
+    },
+    {
+      "i": 3,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Menguatkan",
+      "caption": false,
+      "narasi": "Langit tidak membiarkan hamba yang terluka sendirian memikul beratnya kepedihan dunia.",
+      "teks": [
+        "Langit Menguatkan",
+        "Jiwa yang Terluka"
+      ]
+    },
+    {
+      "i": 4,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [],
+      "sorot": "Hadiah",
+      "caption": false,
+      "narasi": "Di puncak mi'raj, sebuah hadiah paling berharga diturunkan untuk menjaga hati kita.",
+      "teks": [
+        "Hadiah Berharga",
+        "Untuk Hatimu"
+      ]
+    },
+    {
+      "i": 5,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "Perjumpaan",
+      "caption": false,
+      "narasi": "Bukan tugas yang menekan, shalat adalah ruang perjumpaan terindah antara hamba dan Rabb-nya.",
+      "teks": [
+        "Ruang Perjumpaan",
+        "Paling Indah"
+      ]
+    },
+    {
+      "i": 6,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Sesak",
+      "caption": false,
+      "narasi": "Perintah shalat diturunkan langsung di langit, saat bumi terasa terlalu sesak ditinggali.",
+      "teks": [
+        "Ketika Bumi",
+        "Terasa Terlalu Sesak"
+      ]
+    },
+    {
+      "i": 7,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Rehat",
+      "caption": false,
+      "narasi": "Maka shalat sesungguhnya adalah undangan terbuka untuk jeda dari bisingnya dunia.",
+      "teks": [
+        "Undangan Rehat",
+        "Dari Bising Dunia"
+      ]
+    },
+    {
+      "i": 8,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "sholat"
+      ],
+      "sorot": "Lepaskan",
+      "caption": false,
+      "narasi": "Saat kedua tanganmu terangkat bertakbir, kamu sedang melempar seluruh beban ke belakang.",
+      "teks": [
+        "Lepaskan Beban",
+        "Dalam Takbir"
+      ]
+    },
+    {
+      "i": 9,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Mengecil",
+      "caption": false,
+      "narasi": "Dunia yang tadinya tampak raksasa, seketika mengecil saat kebesaran Allah kau akui.",
+      "teks": [
+        "Dunia Mengecil",
+        "Di Hadapan-Nya"
+      ]
+    },
+    {
+      "i": 10,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Pulang",
+      "caption": false,
+      "narasi": "Khusyuk bukanlah hilangnya pikiran, melainkan kembalinya hatimu yang tersesat menuju pulang.",
+      "teks": [
+        "Kembalinya Hati",
+        "Menuju Pulang"
+      ]
+    },
+    {
+      "i": 11,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "Runtuhkan",
+      "caption": false,
+      "narasi": "Ketika punggungmu merunduk dalam ruku, kesombongan dan rasa cemas ikut runtuh perlahan.",
+      "teks": [
+        "Runtuhkan Cemas",
+        "Saat Ruku"
+      ]
+    },
+    {
+      "i": 12,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Dekat",
+      "caption": false,
+      "narasi": "Dan saat keningmu menyentuh tanah, kamu berada di tempat yang paling mulia.",
+      "teks": [
+        "Paling Dekat",
+        "Saat Bersujud"
+      ]
+    },
+    {
+      "i": 13,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Menangis",
+      "caption": false,
+      "narasi": "Di atas sajadah hening, kamu bebas menumpahkan air mata tanpa takut dihakimi.",
+      "teks": [
+        "Menangis Tanpa",
+        "Takut Dihakimi"
+      ]
+    },
+    {
+      "i": 14,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Dikuatkan",
+      "caption": false,
+      "narasi": "Masalahmu mungkin belum selesai, tetapi pundak batinmu telah diberi kekuatan baru.",
+      "teks": [
+        "Pundak Batin",
+        "Dikuatkan Kembali"
+      ]
+    },
+    {
+      "i": 15,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "Letih",
+      "caption": false,
+      "narasi": "Setiap adzan berkumandang, itulah saatnya mi'raj kecil bagi hatimu yang letih.",
+      "teks": [
+        "Mi'raj Kecil",
+        "Bagi Jiwa Letih"
+      ]
+    },
+    {
+      "i": 16,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Bukan",
+      "caption": false,
+      "narasi": "Jangan lagi melihat shalat sebagai deretan kewajiban yang menyita waktu sempitmu.",
+      "teks": [
+        "Bukan Sekadar",
+        "Gugur Kewajiban"
+      ]
+    },
+    {
+      "i": 17,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Kasih",
+      "caption": false,
+      "narasi": "Pandanglah ia sebagai jeda penuh kasih, saat Penciptamu rindu mendengar keluh kesahmu.",
+      "teks": [
+        "Jeda Kasih",
+        "Mendengar Keluhmu"
+      ]
+    },
+    {
+      "i": 18,
+      "tipe": "penutup",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Pulang",
+      "caption": false,
+      "narasi": "Mulai hari ini, hamparkan sajadahmu dan jadikan setiap sujud tempat jiwamu pulang.",
+      "teks": [
+        "Jadikan Sujud",
+        "Tempatmu Pulang"
+      ],
+      "handle": "@nurverse"
+    }
+  ]
+}

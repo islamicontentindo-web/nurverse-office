@@ -612,6 +612,105 @@
         ],
         "hadis": []
       }
+    },
+    {
+      "pekan": "2026-W53",
+      "gaya": "ilustrasi",
+      "status": "menunggu_persetujuan",
+      "percobaan": 0,
+      "dibuat": "2026-12-23T13:37:08.371Z",
+      "id": "2026-W53-U1",
+      "jenis": "utama",
+      "slot": "2027-01-01T09:00:00.000Z",
+      "topik": "Hikmah Perjalanan Isra Mi'raj dan Hadirnya Kewajiban Shalat",
+      "sudut": "Bagaimana shalat menjadi sarana mi'raj bagi hati manusia yang lelah dengan beban dunia",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "al-isra:1",
+          "al-mu'minun:1-2"
+        ],
+        "hadis": []
+      },
+      "detik": 119,
+      "ytId": "JZwNiCoXEZM",
+      "judul": "Saat Jiwa Lelah: Menemukan Mi'raj dalam Shalat"
+    },
+    {
+      "pekan": "2026-W53",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-23T13:37:08.371Z",
+      "id": "2026-W53-S1",
+      "jenis": "short",
+      "slot": "2026-12-28T05:30:00.000Z",
+      "topik": "Kesalahan saat memandang shalat",
+      "sudut": "Menganggap shalat hanya sebagai gugurnya kewajiban, bukan kebutuhan jiwa",
+      "formula": "kesalahan-umum",
+      "dalil": {
+        "ayat": [
+          "ar-ra'd:28"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W53",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-23T13:37:08.371Z",
+      "id": "2026-W53-S2",
+      "jenis": "short",
+      "slot": "2026-12-28T22:30:00.000Z",
+      "topik": "Pertanyaan tentang arah sujud",
+      "sudut": "Saat lelah melanda, ke mana lagi tempat mengadu selain sujud?",
+      "formula": "pertanyaan-yang-tak-bisa-ditutup",
+      "dalil": {
+        "ayat": [
+          "al-'alaq:19"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W53",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-23T13:37:08.371Z",
+      "id": "2026-W53-S3",
+      "jenis": "short",
+      "slot": "2026-12-30T11:30:00.000Z",
+      "topik": "Taruhan ketenangan hidup",
+      "sudut": "Kamu akan kehilangan ketenangan terbesar jika terus menunda waktu shalat",
+      "formula": "taruhan-kehilangan",
+      "dalil": {
+        "ayat": [
+          "ta-ha:14"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2026-W53",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-23T13:37:08.371Z",
+      "id": "2026-W53-S4",
+      "jenis": "short",
+      "slot": "2027-01-02T01:00:00.000Z",
+      "topik": "Makna gerakan shalat",
+      "sudut": "Setiap gerak dalam shalat adalah simbol kepasrahan total kepada Sang Pencipta",
+      "formula": "angka-spesifik",
+      "dalil": {
+        "ayat": [
+          "an-nisa:103"
+        ],
+        "hadis": []
+      }
     }
   ]
 }

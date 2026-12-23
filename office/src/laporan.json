@@ -1,6 +1,6 @@
 {
   "tara": {
-    "ringkasan": "Musim: 7 Rajab 1448. 6 video outlier di niche, 10 tren Indonesia dipantau.",
+    "ringkasan": "Musim: 14 Rajab 1448. 6 video outlier di niche, 10 tren Indonesia dipantau.",
     "angka": [
       {
         "label": "Outlier niche",
@@ -9,20 +9,20 @@
     ]
   },
   "bima": {
-    "ringkasan": "Pekan 2026-W52: 1 utama + 4 short direncanakan.",
+    "ringkasan": "Pekan 2026-W53: 1 utama + 4 short direncanakan.",
     "angka": [
       {
         "label": "Dalam antrean",
-        "nilai": "19 video"
+        "nilai": "24 video"
       }
     ]
   },
   "laila": {
-    "ringkasan": "14 naskah selesai.",
+    "ringkasan": "15 naskah selesai.",
     "angka": [
       {
         "label": "Panggilan LLM hari ini",
-        "nilai": "0/30"
+        "nilai": "3/30"
       }
     ]
   },
@@ -30,11 +30,12 @@
     "ringkasan": "Semua dalil yang tayang berasal dari sumber terverifikasi."
   },
   "nadia": {
-    "ringkasan": "3 video menunggu persetujuanmu.",
+    "ringkasan": "4 video menunggu persetujuanmu.",
     "menunggu": [
       "Setujui: Cara Sabar Mengubah Beban Jadi Ketenangan",
       "Setujui: Saat Beban Hidup Terasa Melampaui Batas",
-      "Setujui: Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa"
+      "Setujui: Mengapa Shalat Dijemput ke Langit? Hadiah Penenang Jiwa",
+      "Setujui: Saat Jiwa Lelah: Menemukan Mi'raj dalam Shalat"
     ],
     "mendesak": [
       "Jadwal tayang <24 jam: Cara Sabar Mengubah Beban Jadi Ketenangan",
@@ -43,22 +44,22 @@
     "angka": [
       {
         "label": "Menunggu",
-        "nilai": "3 video"
+        "nilai": "4 video"
       }
     ]
   },
   "rafi": {
-    "ringkasan": "14 storyboard dibuat sesuai standar NURVERSE."
+    "ringkasan": "15 storyboard dibuat sesuai standar NURVERSE."
   },
   "salma": {
     "ringkasan": "Suara: id-ID-ArdiNeural. Ayat tidak dibacakan suara sintetis, hanya terjemahannya."
   },
   "dika": {
-    "ringkasan": "14 video sudah dirender.",
+    "ringkasan": "15 video sudah dirender.",
     "angka": [
       {
         "label": "Total render",
-        "nilai": "18 menit"
+        "nilai": "20 menit"
       }
     ]
   },
