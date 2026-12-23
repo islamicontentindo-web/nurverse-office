@@ -1,11 +1,5 @@
 [
   {
-    "t": "2026-12-18T12:36:24.636Z",
-    "agen": "tick",
-    "teks": "selesai dalam 240 detik",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-18T19:43:31.746Z",
     "agen": "tick",
     "teks": "denyut dimulai",
@@ -478,5 +472,11 @@
     "agen": "tick",
     "teks": "selesai dalam 589 detik",
     "tingkat": "info"
+  },
+  {
+    "t": "2026-12-23T17:29:49.964Z",
+    "agen": "nadia",
+    "teks": "persetujuan gagal: atur status 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid scheduled publishing time.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid scheduled publishing time.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidPubli",
+    "tingkat": "galat"
   }
 ]
