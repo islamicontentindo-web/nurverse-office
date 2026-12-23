@@ -1,23 +1,5 @@
 [
   {
-    "t": "2026-12-18T19:43:31.746Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-18T19:43:45.310Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-18T19:43:45.431Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-18T19:43:45.434Z",
     "agen": "tick",
     "teks": "selesai dalam 14 detik",
@@ -474,9 +456,27 @@
     "tingkat": "info"
   },
   {
-    "t": "2026-12-23T17:29:49.964Z",
-    "agen": "nadia",
-    "teks": "persetujuan gagal: atur status 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid scheduled publishing time.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid scheduled publishing time.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidPubli",
+    "t": "2026-12-23T17:30:21.408Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-23T17:30:54.274Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-23T17:30:54.398Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-23T17:30:54.399Z",
+    "agen": "tick",
+    "teks": "selesai dalam 33 detik",
+    "tingkat": "info"
   }
 ]
