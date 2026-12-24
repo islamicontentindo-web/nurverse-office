@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-24T10:12:32.130Z",
+  "diperbarui": "2026-12-24T18:40:43.528Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
@@ -7,7 +7,7 @@
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | The operation was aborted due to timeout"
+    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
   ],
   "antrean": [
     {
@@ -139,6 +139,30 @@
   ],
   "log": [
     {
+      "t": "2026-12-24T18:40:43.517Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-24T18:40:43.210Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-24T18:40:28.880Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-24T10:12:32.131Z",
+      "agen": "tick",
+      "teks": "selesai dalam 142 detik",
+      "tingkat": "info"
+    },
+    {
       "t": "2026-12-24T10:12:32.128Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
@@ -263,30 +287,6 @@
       "agen": "hasan",
       "teks": "2026-W53-U1: dalil dibuang (tak terverifikasi): al-isra:1, al-mu'minun:1-2",
       "tingkat": "peringatan"
-    },
-    {
-      "t": "2026-12-23T13:38:41.762Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-23T13:38:29.685Z",
-      "agen": "laila",
-      "teks": "naskah utama: \"Saat Jiwa Lelah: Menemukan Mi'raj dalam Shalat\"",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-23T13:37:08.371Z",
-      "agen": "bima",
-      "teks": "rencana 2026-W53: \"Hikmah Perjalanan Isra Mi'raj dan Hadirnya Kewajiban Shalat\" + 4 short",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-23T13:37:01.672Z",
-      "agen": "tara",
-      "teks": "riset selesai: 6 outlier, 10 tren ID",
-      "tingkat": "info"
     }
   ]
 }
