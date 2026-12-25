@@ -1,5 +1,5 @@
 {
-  "diperbarui": "2026-12-24T18:40:43.528Z",
+  "diperbarui": "2026-12-25T01:19:58.084Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
@@ -7,7 +7,7 @@
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "naskah: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout"
   ],
   "antrean": [
     {
@@ -139,6 +139,30 @@
   ],
   "log": [
     {
+      "t": "2026-12-25T01:19:58.083Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-25T01:19:57.969Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-25T01:15:57.958Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-24T18:40:43.536Z",
+      "agen": "tick",
+      "teks": "selesai dalam 15 detik",
+      "tingkat": "info"
+    },
+    {
       "t": "2026-12-24T18:40:43.517Z",
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
@@ -263,30 +287,6 @@
       "agen": "fikri",
       "teks": "statistik 11 video diperbarui",
       "tingkat": "info"
-    },
-    {
-      "t": "2026-12-23T13:46:46.460Z",
-      "agen": "nadia",
-      "teks": "2026-W53-U1 terunggah (menunggu_persetujuan), tayang 2027-01-01T09:00:00.000Z",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-23T13:46:46.459Z",
-      "agen": "nadia",
-      "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
-      "tingkat": "peringatan"
-    },
-    {
-      "t": "2026-12-23T13:44:06.951Z",
-      "agen": "dika",
-      "teks": "render 2026-W53-U1 (19 adegan)…",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-23T13:38:42.434Z",
-      "agen": "hasan",
-      "teks": "2026-W53-U1: dalil dibuang (tak terverifikasi): al-isra:1, al-mu'minun:1-2",
-      "tingkat": "peringatan"
     }
   ]
 }
