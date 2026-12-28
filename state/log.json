@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-22T22:59:14.097Z",
-    "agen": "tick",
-    "teks": "selesai dalam 14 detik",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-23T05:51:43.114Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-23T05:53:38.253Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 12879 | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-23T05:53:38.451Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-23T05:53:38.454Z",
     "agen": "tick",
     "teks": "selesai dalam 115 detik",
@@ -477,6 +453,30 @@
     "t": "2026-12-28T00:59:11.354Z",
     "agen": "tick",
     "teks": "selesai dalam 89 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-28T11:14:22.985Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-28T11:16:46.516Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | The operation was aborted due to timeout",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-28T11:16:46.611Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-28T11:16:46.613Z",
+    "agen": "tick",
+    "teks": "selesai dalam 144 detik",
     "tingkat": "info"
   }
 ]
