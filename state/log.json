@@ -1,29 +1,5 @@
 [
   {
-    "t": "2026-12-23T05:53:38.454Z",
-    "agen": "tick",
-    "teks": "selesai dalam 115 detik",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-23T13:36:57.773Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-23T13:37:01.672Z",
-    "agen": "tara",
-    "teks": "riset selesai: 6 outlier, 10 tren ID",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-23T13:37:08.371Z",
-    "agen": "bima",
-    "teks": "rencana 2026-W53: \"Hikmah Perjalanan Isra Mi'raj dan Hadirnya Kewajiban Shalat\" + 4 short",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-23T13:38:29.685Z",
     "agen": "laila",
     "teks": "naskah utama: \"Saat Jiwa Lelah: Menemukan Mi'raj dalam Shalat\"",
@@ -477,6 +453,30 @@
     "t": "2026-12-28T11:16:46.613Z",
     "agen": "tick",
     "teks": "selesai dalam 144 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-28T22:20:29.802Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-28T22:21:50.327Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 12627 | Expected ',' or ']' after array element in JSON at position 12531",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-28T22:21:50.426Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-28T22:21:50.429Z",
+    "agen": "tick",
+    "teks": "selesai dalam 81 detik",
     "tingkat": "info"
   }
 ]
