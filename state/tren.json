@@ -1,8 +1,8 @@
 {
-  "dibuat": "2026-12-23T13:36:57.775Z",
-  "pekan": "2026-W52",
+  "dibuat": "2026-12-30T14:11:15.510Z",
+  "pekan": "2026-W53",
   "musim": {
-    "hijriah": "14 Rajab 1448",
+    "hijriah": "21 Rajab 1448",
     "bulan_ini": [
       "Isra Mi'raj (27 Rajab) dan shalat"
     ],
@@ -12,65 +12,65 @@
     "catatan": "Hari Jumat: tema Jumat/shalawat/sedekah selalu relevan."
   },
   "tren_id": [
-    "antalyaspor",
-    "global stock ai",
-    "prabowo subianto",
-    "liga super malaysia",
-    "amad diallo",
-    "alanyaspor",
-    "john herdman",
-    "live sports",
-    "ahmad dhani",
-    "uthai thani vs buriram utd"
+    "bursa transfer persib",
+    "igor matanović",
+    "diógenes",
+    "estoril",
+    "kementerian haji dan umrah republik indonesia",
+    "buriram",
+    "lahan",
+    "bkn",
+    "harga pertamax",
+    "fulham vs arsenal"
   ],
   "outlier": [
     {
       "judul": "Selalu bermuhasabah diri #share #quotes #yukberdoa #lenteradoa #muhasabahdiri #muhasabah #muslim",
       "kanal": "Muhammad Imam Perdana",
-      "tayang": 6943595,
-      "median_kanal": 7668,
-      "kelipatan": 905.5,
-      "umur_hari": 12
+      "tayang": 8246426,
+      "median_kanal": 789,
+      "kelipatan": 10451.7,
+      "umur_hari": 19
+    },
+    {
+      "judul": "Doa Meminta Hujan #motivation #education #inspiration #pendidikan #islam #doa #DoaMemintaHujan",
+      "kanal": "Alesha Pris ",
+      "tayang": 8080827,
+      "median_kanal": 3335,
+      "kelipatan": 2423,
+      "umur_hari": 4
+    },
+    {
+      "judul": "Semoga bermanfaat #dakwah #trending #motivasi #shortvidio #fyp #short #viralvidio #islam #quotes",
+      "kanal": "Ciara News",
+      "tayang": 3445795,
+      "median_kanal": 21533,
+      "kelipatan": 160,
+      "umur_hari": 5
     },
     {
       "judul": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fypX#short#viralvidio#islam#quotes",
       "kanal": "MOTIFASI HIDUP",
-      "tayang": 2903432,
-      "median_kanal": 11657.5,
-      "kelipatan": 249.1,
-      "umur_hari": 3
+      "tayang": 3233161,
+      "median_kanal": 35529,
+      "kelipatan": 91,
+      "umur_hari": 10
     },
     {
-      "judul": "semoga bermanfaat #dakwah #trending #motivasi #fyp #short #viralvideo #islam #quotes",
-      "kanal": "Risma Update33",
-      "tayang": 2314887,
-      "median_kanal": 19065.5,
-      "kelipatan": 121.4,
-      "umur_hari": 8
+      "judul": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "kanal": "Rizkia News",
+      "tayang": 6874666,
+      "median_kanal": 117250,
+      "kelipatan": 58.6,
+      "umur_hari": 6
     },
     {
-      "judul": "Semoga bermanfaat !!#motivasi#hardgumay#ramalan#quranquotes#feedshorts#viralvideo#fypシ",
-      "kanal": "Adzkia Mafaza",
-      "tayang": 3975132,
-      "median_kanal": 44098,
-      "kelipatan": 90.1,
-      "umur_hari": 5
-    },
-    {
-      "judul": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam #quotes",
-      "kanal": "rahmanews",
-      "tayang": 2620809,
-      "median_kanal": 35631,
-      "kelipatan": 73.6,
-      "umur_hari": 7
-    },
-    {
-      "judul": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#shorts#viralvideo #islam#qoutes",
-      "kanal": "Difa New",
-      "tayang": 3218972,
-      "median_kanal": 67672,
-      "kelipatan": 47.6,
-      "umur_hari": 5
+      "judul": "Semoga bermanfaat‼️#motivasi #hardgumay#ramalan #quranquotes #feedshorts#viralvideo #fypシ",
+      "kanal": "Vivi Amalia",
+      "tayang": 4901197,
+      "median_kanal": 118610,
+      "kelipatan": 41.3,
+      "umur_hari": 1
     }
   ],
   "catatan": []

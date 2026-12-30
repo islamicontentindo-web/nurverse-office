@@ -711,6 +711,101 @@
         ],
         "hadis": []
       }
+    },
+    {
+      "pekan": "2027-W01",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-30T14:11:38.812Z",
+      "id": "2027-W01-U1",
+      "jenis": "utama",
+      "slot": "2027-01-08T09:00:00.000Z",
+      "topik": "Kisah hikmah perjalanan hati menuju shalat yang lebih khusyuk",
+      "sudut": "Bagaimana ketenangan jiwa lahir dari sujud yang benar-benar dirasakan, mengaitkan momen Isra Mi'raj",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "al-mu'minun:1-2"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2027-W01",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-30T14:11:38.812Z",
+      "id": "2027-W01-S1",
+      "jenis": "short",
+      "slot": "2027-01-04T05:30:00.000Z",
+      "topik": "Muhasabah diri sebelum bulan mulia tiba",
+      "sudut": "Kesalahan umum dalam menilai amal diri sendiri yang sering membuat lelah",
+      "formula": "kesalahan-umum",
+      "dalil": {
+        "ayat": [
+          "al-hasyr:18"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2027-W01",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-30T14:11:38.812Z",
+      "id": "2027-W01-S2",
+      "jenis": "short",
+      "slot": "2027-01-04T22:30:00.000Z",
+      "topik": "Doa dan dzikir harian penenang jiwa",
+      "sudut": "Taruhan kehilangan ketenangan jika melewatkan dzikir ini di tengah kesibukan",
+      "formula": "taruhan-kehilangan",
+      "dalil": {
+        "ayat": [
+          "ar-ra'd:28"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2027-W01",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-30T14:11:38.812Z",
+      "id": "2027-W01-S3",
+      "jenis": "short",
+      "slot": "2027-01-06T11:30:00.000Z",
+      "topik": "Ayat tentang sabar dan syukur",
+      "sudut": "Pertanyaan yang tak bisa kamu tutup tentang nikmat yang sering terlewat",
+      "formula": "pertanyaan-yang-tak-bisa-ditutup",
+      "dalil": {
+        "ayat": [
+          "ibrahim:7"
+        ],
+        "hadis": []
+      }
+    },
+    {
+      "pekan": "2027-W01",
+      "gaya": "ilustrasi",
+      "status": "rencana",
+      "percobaan": 0,
+      "dibuat": "2026-12-30T14:11:38.812Z",
+      "id": "2027-W01-S4",
+      "jenis": "short",
+      "slot": "2027-01-09T01:00:00.000Z",
+      "topik": "Asmaul Husna untuk pengharapan",
+      "sudut": "Mengenal nama Allah Al-Latif dalam setiap kejadian kecil hari ini",
+      "formula": "pernyataan-tegas",
+      "dalil": {
+        "ayat": [
+          "al-mulk:14"
+        ],
+        "hadis": []
+      }
     }
   ]
 }
