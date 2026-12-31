@@ -1,0 +1,306 @@
+{
+  "adegan": [
+    {
+      "jenis": "renungan",
+      "narasi": "Selama kamu masih menganggap shalat sekadar gerakan raga, hatimu akan tetap gelisah.",
+      "teks": [
+        "Hanya Menggugurkan",
+        "Kewajiban Semata"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "berdiri",
+      "sorot": "Kewajiban",
+      "prop": [
+        "siluet"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Setiap hari kamu berdiri di atas sajadah dengan pikiran yang masih melayang jauh.",
+      "teks": [
+        "Berdiri di Sajadah",
+        "Pikiran Melayang"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "berdiri",
+      "sorot": "Pikiran"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Rukuk dan sujud terlalui begitu cepat, seakan ada hal penting yang sedang kamu kejar.",
+      "teks": [
+        "Terburu Mengejar",
+        "Urusan Dunia"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "ruku",
+      "sorot": "Terburu"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Padahal saat Isra Mi'raj, perintah shalat dihadiahkan langsung untuk menghibur hati yang berduka.",
+      "teks": [
+        "Hadiah Penghibur",
+        "Hati yang Berduka"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "tunduk",
+      "sorot": "Penghibur",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Pertemuan suci di langit tertinggi itu membawa oleh-oleh berupa jeda dari hiruk-pikuk bumi.",
+      "teks": [
+        "Jeda Sejenak",
+        "Dari Hiruk-Pikuk"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "kosong",
+      "sorot": "Jeda",
+      "prop": [
+        "pintu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Shalat diturunkan bukan untuk menambah beban, melainkan jalan pulang bagi jiwa yang resah.",
+      "teks": [
+        "Jalan Pulang",
+        "Jiwa yang Resah"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "duduk",
+      "sorot": "Pulang"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Kemenangan sejati bermula dari hati yang tunduk sepenuhnya di hadapan Sang Pencipta.",
+      "teks": [
+        "Tunduk Penuh",
+        "Di Hadapan-Nya"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "tunduk",
+      "sorot": "Tunduk"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Khusyuk bukanlah hilangnya semua pikiran, melainkan kesadaran penuh saat berbicara kepada-Nya.",
+      "teks": [
+        "Sadar Penuh",
+        "Saat Berbicara"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "berdiri",
+      "sorot": "Sadar"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Lihatlah bagaimana posisi sujud meletakkan bagian tubuhmu yang paling mulia ke tanah.",
+      "teks": [
+        "Meletakkan Diri",
+        "Ke Tempat Terendah"
+      ],
+      "motif": "bintang",
+      "latar": "gelap",
+      "aksi": "sujud",
+      "sorot": "Terendah",
+      "prop": [
+        "batu"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Di titik terendah itulah, jiwamu sebenarnya sedang berada di tempat paling dekat.",
+      "teks": [
+        "Paling Rendah",
+        "Paling Dekat"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "sujud",
+      "sorot": "Dekat"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Saat dahimu menyentuh bumi, lepaskan semua genggaman dan rasa cemasmu tentang esok.",
+      "teks": [
+        "Lepaskan Beban",
+        "Tentang Hari Esok"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "sujud",
+      "sorot": "Lepaskan",
+      "prop": [
+        "rumah"
+      ]
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Bumi yang kamu tempati mendengar bisikan lirih yang tidak mampu kamu ucapkan.",
+      "teks": [
+        "Bisikan Lirih",
+        "Yang Terdengar"
+      ],
+      "motif": "bintang",
+      "latar": "lentera",
+      "aksi": "sujud",
+      "sorot": "Bisikan"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Tarik napas perlahan di setiap pergantian gerakan shalat yang kamu lakukan.",
+      "teks": [
+        "Bernapas Tenang",
+        "Di Setiap Gerak"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "duduk",
+      "sorot": "Tenang"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Jangan biarkan lisanmu membaca tanpa disimak oleh detak jantungmu sendiri.",
+      "teks": [
+        "Simak Bacaan",
+        "Dengan Hatimu"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdiri",
+      "sorot": "Hatimu"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Rasakan setiap kata pujian sebagai pengakuan bahwa dirimu begitu rapuh tanpa pertolongan-Nya.",
+      "teks": [
+        "Pengakuan Hati",
+        "Yang Rapuh"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "ruku",
+      "sorot": "Rapuh"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Ketika kamu berhenti terburu-buru, kedamaian perlahan meresap ke dalam ruang dadamu.",
+      "teks": [
+        "Kedamaian Datang",
+        "Dalam Hening"
+      ],
+      "motif": "bintang",
+      "latar": "malam",
+      "aksi": "duduk",
+      "sorot": "Kedamaian"
+    },
+    {
+      "jenis": "poin",
+      "narasi": "Sujud yang dirasakan sungguh-sungguh akan mengubah cara pandangmu terhadap dunia.",
+      "teks": [
+        "Mengubah Cara",
+        "Memandang Dunia"
+      ],
+      "motif": "bintang",
+      "latar": "fajar",
+      "aksi": "berdoa",
+      "sorot": "Dunia"
+    },
+    {
+      "jenis": "renungan",
+      "narasi": "Masalahmu mungkin belum selesai, tetapi hatimu menjadi lapang untuk memikulnya.",
+      "teks": [
+        "Hati Lapang",
+        "Menghadapi Ujian"
+      ],
+      "motif": "bintang",
+      "latar": "cahaya",
+      "aksi": "berdiri",
+      "sorot": "Lapang"
+    },
+    {
+      "jenis": "penutup",
+      "narasi": "Mulai shalat berikutnya, luaskan waktu sujudmu dan rasakan ketenangan yang selama ini kamu cari.",
+      "teks": [
+        "Luaskan Sujud",
+        "Temukan Ketenangan"
+      ],
+      "motif": "bintang",
+      "latar": "masjid",
+      "aksi": "sujud",
+      "sorot": "Ketenangan",
+      "prop": [
+        "saf"
+      ]
+    }
+  ],
+  "hook": "Selama kamu masih menganggap shalat sekadar gerakan raga, hatimu akan tetap gelisah.",
+  "label": "RAHASIA SUJUD",
+  "judul": "Cara Menemukan Ketenangan Lewat Sujud",
+  "thumb": "TEMUKAN TENANGMU",
+  "deskripsi": "Pernahkah kamu merasa shalatmu berlalu begitu saja tanpa meninggalkan ketenangan di dalam hati? Video ini mengajakmu merenungkan kembali makna shalat dan keindahan sujud sebagai tempat melepaskan segala resah. Mari melangkah perlahan menuju shalat yang benar-benar menghidupkan jiwa.",
+  "tag": [
+    "shalat khusyuk",
+    "sujud",
+    "ketenangan hati",
+    "renungan islam",
+    "makna shalat",
+    "isra miraj",
+    "doa penenang hati",
+    "nurverse",
+    "muhasabah diri",
+    "hikmah shalat"
+  ],
+  "kueri": [
+    "cara sholat lebih khusyuk",
+    "mengapa sholat belum tenang",
+    "hikmah sujud dalam islam"
+  ],
+  "masalah_paket": [],
+  "hook_info": {
+    "teks": "Selama kamu masih menganggap shalat sekadar gerakan raga, hatimu akan tetap gelisah.",
+    "skor": 41,
+    "panel": {
+      "spesifik": 34,
+      "menyapa": 96,
+      "taruhan": 22,
+      "penasaran": 24,
+      "ringkas": 90
+    },
+    "semua": [
+      [
+        "Selama kamu masih menganggap shalat sekadar gerakan raga, hatimu akan tetap gelisah.",
+        41
+      ],
+      [
+        "Kamu mengira shalat itu beban, padahal ia adalah jemputan menuju ketenangan hakiki.",
+        40
+      ],
+      [
+        "Kamu tidak akan pernah menemukan ketenangan jika sujudmu masih terburu-buru mengejar dunia.",
+        38
+      ],
+      [
+        "Jiwamu lelah bukan karena beban hidup, tapi karena sujudmu kehilangan rasa kehadiran Ilahi.",
+        37
+      ],
+      [
+        "Shalatmu selama ini mungkin hanya menggugurkan kewajiban, bukan mengistirahatkan jiwamu yang lelah.",
+        35
+      ]
+    ]
+  }
+}

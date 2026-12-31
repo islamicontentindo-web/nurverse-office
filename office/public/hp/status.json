@@ -1,13 +1,13 @@
 {
-  "diperbarui": "2026-12-31T14:24:15.946Z",
+  "diperbarui": "2026-12-31T21:29:37.958Z",
   "mode": "review",
   "repo": "islamicontentindo-web/nurverse-office",
   "penggunaan": {
-    "llm": 0,
+    "llm": 2,
     "batas": 30
   },
   "peringatan": [
-    "naskah: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "naskah: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 16612 | Expected ',' or ']' after array element in JSON at position 18504"
   ],
   "antrean": [
     {
@@ -49,11 +49,11 @@
     {
       "id": "2027-W01-U1",
       "jenis": "utama",
-      "judul": "Kisah hikmah perjalanan hati menuju shalat yang lebih khusyuk",
-      "status": "rencana",
-      "label": "direncanakan",
+      "judul": "Cara Menemukan Ketenangan Lewat Sujud",
+      "status": "menunggu_persetujuan",
+      "label": "menunggu persetujuanmu",
       "slot": "2027-01-08T09:00:00.000Z",
-      "ytId": null
+      "ytId": "bXjKlcJnCZs"
     },
     {
       "id": "2026-W53-S4",
@@ -138,6 +138,60 @@
     }
   ],
   "log": [
+    {
+      "t": "2026-12-31T21:29:37.956Z",
+      "agen": "fikri",
+      "teks": "statistik 11 video diperbarui",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-31T21:29:37.823Z",
+      "agen": "nadia",
+      "teks": "2027-W01-U1 terunggah (menunggu_persetujuan), tayang 2027-01-08T09:00:00.000Z",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-31T21:29:37.823Z",
+      "agen": "nadia",
+      "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
+      "tingkat": "peringatan"
+    },
+    {
+      "t": "2026-12-31T21:25:59.871Z",
+      "agen": "dika",
+      "teks": "render 2027-W01-U1 (19 adegan)…",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-31T21:24:56.085Z",
+      "agen": "hasan",
+      "teks": "2027-W01-U1: dalil dibuang (tak terverifikasi): al-mu'minun:1-2",
+      "tingkat": "peringatan"
+    },
+    {
+      "t": "2026-12-31T21:24:55.558Z",
+      "agen": "laila",
+      "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 16612 | Expected ',' or ']' after array element in JSON at position 18504",
+      "tingkat": "galat"
+    },
+    {
+      "t": "2026-12-31T21:23:13.091Z",
+      "agen": "laila",
+      "teks": "naskah utama: \"Cara Menemukan Ketenangan Lewat Sujud\"",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-31T21:21:07.506Z",
+      "agen": "tick",
+      "teks": "denyut dimulai",
+      "tingkat": "info"
+    },
+    {
+      "t": "2026-12-31T14:24:15.946Z",
+      "agen": "tick",
+      "teks": "selesai dalam 15 detik",
+      "tingkat": "info"
+    },
     {
       "t": "2026-12-31T14:24:15.944Z",
       "agen": "fikri",
@@ -232,60 +286,6 @@
       "t": "2026-12-30T14:11:20.618Z",
       "agen": "tara",
       "teks": "riset selesai: 6 outlier, 10 tren ID",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-30T14:11:15.508Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-30T06:09:36.762Z",
-      "agen": "tick",
-      "teks": "selesai dalam 240 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-30T06:09:36.757Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-30T06:09:36.601Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: The operation was aborted due to timeout | The operation was aborted due to timeout",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-30T06:05:36.586Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-29T23:40:42.158Z",
-      "agen": "tick",
-      "teks": "selesai dalam 103 detik",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-29T23:40:42.155Z",
-      "agen": "fikri",
-      "teks": "statistik 11 video diperbarui",
-      "tingkat": "info"
-    },
-    {
-      "t": "2026-12-29T23:40:41.993Z",
-      "agen": "laila",
-      "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 18913 | Expected ',' or ']' after array element in JSON at position 19477",
-      "tingkat": "galat"
-    },
-    {
-      "t": "2026-12-29T23:38:59.605Z",
-      "agen": "tick",
-      "teks": "denyut dimulai",
       "tingkat": "info"
     }
   ]

@@ -715,7 +715,7 @@
     {
       "pekan": "2027-W01",
       "gaya": "ilustrasi",
-      "status": "rencana",
+      "status": "menunggu_persetujuan",
       "percobaan": 0,
       "dibuat": "2026-12-30T14:11:38.812Z",
       "id": "2027-W01-U1",
@@ -729,7 +729,10 @@
           "al-mu'minun:1-2"
         ],
         "hadis": []
-      }
+      },
+      "detik": 118,
+      "ytId": "bXjKlcJnCZs",
+      "judul": "Cara Menemukan Ketenangan Lewat Sujud"
     },
     {
       "pekan": "2027-W01",

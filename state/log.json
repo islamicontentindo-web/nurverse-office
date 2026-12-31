@@ -1,59 +1,5 @@
 [
   {
-    "t": "2026-12-25T10:21:36.427Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-25T10:21:36.429Z",
-    "agen": "tick",
-    "teks": "selesai dalam 159 detik",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-25T18:40:53.132Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-25T18:41:06.136Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-25T18:41:06.253Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-25T18:41:06.255Z",
-    "agen": "tick",
-    "teks": "selesai dalam 13 detik",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-26T01:06:06.012Z",
-    "agen": "tick",
-    "teks": "denyut dimulai",
-    "tingkat": "info"
-  },
-  {
-    "t": "2026-12-26T01:07:59.507Z",
-    "agen": "laila",
-    "teks": "menulis gagal: semua penyedia LLM gagal: gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "tingkat": "galat"
-  },
-  {
-    "t": "2026-12-26T01:07:59.635Z",
-    "agen": "fikri",
-    "teks": "statistik 11 video diperbarui",
-    "tingkat": "info"
-  },
-  {
     "t": "2026-12-26T01:07:59.638Z",
     "agen": "tick",
     "teks": "selesai dalam 114 detik",
@@ -477,6 +423,60 @@
     "t": "2026-12-31T14:24:15.946Z",
     "agen": "tick",
     "teks": "selesai dalam 15 detik",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-31T21:21:07.506Z",
+    "agen": "tick",
+    "teks": "denyut dimulai",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-31T21:23:13.091Z",
+    "agen": "laila",
+    "teks": "naskah utama: \"Cara Menemukan Ketenangan Lewat Sujud\"",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-31T21:24:55.558Z",
+    "agen": "laila",
+    "teks": "menulis gagal: semua penyedia LLM gagal: Expected ',' or ']' after array element in JSON at position 16612 | Expected ',' or ']' after array element in JSON at position 18504",
+    "tingkat": "galat"
+  },
+  {
+    "t": "2026-12-31T21:24:56.085Z",
+    "agen": "hasan",
+    "teks": "2027-W01-U1: dalil dibuang (tak terverifikasi): al-mu'minun:1-2",
+    "tingkat": "peringatan"
+  },
+  {
+    "t": "2026-12-31T21:25:59.871Z",
+    "agen": "dika",
+    "teks": "render 2027-W01-U1 (19 adegan)…",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-31T21:29:37.823Z",
+    "agen": "nadia",
+    "teks": "thumbnail gagal: thumbnail 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticat (akun harus terverifikasi telepon)",
+    "tingkat": "peringatan"
+  },
+  {
+    "t": "2026-12-31T21:29:37.823Z",
+    "agen": "nadia",
+    "teks": "2027-W01-U1 terunggah (menunggu_persetujuan), tayang 2027-01-08T09:00:00.000Z",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-31T21:29:37.956Z",
+    "agen": "fikri",
+    "teks": "statistik 11 video diperbarui",
+    "tingkat": "info"
+  },
+  {
+    "t": "2026-12-31T21:29:37.958Z",
+    "agen": "tick",
+    "teks": "selesai dalam 510 detik",
     "tingkat": "info"
   }
 ]

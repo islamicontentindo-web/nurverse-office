@@ -1,0 +1,351 @@
+{
+  "id": "2027-W01-U1",
+  "jenis": "utama",
+  "gaya": "ilustrasi",
+  "ukuran": [
+    1920,
+    1080
+  ],
+  "judul": "Cara Menemukan Ketenangan Lewat Sujud",
+  "thumb": "TEMUKAN TENANGMU",
+  "adegan": [
+    {
+      "i": 0,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "siluet"
+      ],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Kewajiban",
+      "caption": false,
+      "narasi": "Selama kamu masih menganggap shalat sekadar gerakan raga, hatimu akan tetap gelisah.",
+      "teks": [
+        "Hanya Menggugurkan",
+        "Kewajiban Semata"
+      ],
+      "hud": {
+        "label": "RAHASIA SUJUD",
+        "baris": "CARA MENEMUKAN KETENANGAN LEWA"
+      }
+    },
+    {
+      "i": 1,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Pikiran",
+      "caption": false,
+      "narasi": "Setiap hari kamu berdiri di atas sajadah dengan pikiran yang masih melayang jauh.",
+      "teks": [
+        "Berdiri di Sajadah",
+        "Pikiran Melayang"
+      ]
+    },
+    {
+      "i": 2,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "Terburu",
+      "caption": false,
+      "narasi": "Rukuk dan sujud terlalui begitu cepat, seakan ada hal penting yang sedang kamu kejar.",
+      "teks": [
+        "Terburu Mengejar",
+        "Urusan Dunia"
+      ]
+    },
+    {
+      "i": 3,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Penghibur",
+      "caption": false,
+      "narasi": "Padahal saat Isra Mi'raj, perintah shalat dihadiahkan langsung untuk menghibur hati yang berduka.",
+      "teks": [
+        "Hadiah Penghibur",
+        "Hati yang Berduka"
+      ]
+    },
+    {
+      "i": 4,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [
+        "pintu"
+      ],
+      "aktor": [],
+      "sorot": "Jeda",
+      "caption": false,
+      "narasi": "Pertemuan suci di langit tertinggi itu membawa oleh-oleh berupa jeda dari hiruk-pikuk bumi.",
+      "teks": [
+        "Jeda Sejenak",
+        "Dari Hiruk-Pikuk"
+      ]
+    },
+    {
+      "i": 5,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Pulang",
+      "caption": false,
+      "narasi": "Shalat diturunkan bukan untuk menambah beban, melainkan jalan pulang bagi jiwa yang resah.",
+      "teks": [
+        "Jalan Pulang",
+        "Jiwa yang Resah"
+      ]
+    },
+    {
+      "i": 6,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "tunduk"
+      ],
+      "sorot": "Tunduk",
+      "caption": false,
+      "narasi": "Kemenangan sejati bermula dari hati yang tunduk sepenuhnya di hadapan Sang Pencipta.",
+      "teks": [
+        "Tunduk Penuh",
+        "Di Hadapan-Nya"
+      ]
+    },
+    {
+      "i": 7,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Sadar",
+      "caption": false,
+      "narasi": "Khusyuk bukanlah hilangnya semua pikiran, melainkan kesadaran penuh saat berbicara kepada-Nya.",
+      "teks": [
+        "Sadar Penuh",
+        "Saat Berbicara"
+      ]
+    },
+    {
+      "i": 8,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "gelap",
+      "prop": [
+        "batu"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Terendah",
+      "caption": false,
+      "narasi": "Lihatlah bagaimana posisi sujud meletakkan bagian tubuhmu yang paling mulia ke tanah.",
+      "teks": [
+        "Meletakkan Diri",
+        "Ke Tempat Terendah"
+      ]
+    },
+    {
+      "i": 9,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Dekat",
+      "caption": false,
+      "narasi": "Di titik terendah itulah, jiwamu sebenarnya sedang berada di tempat paling dekat.",
+      "teks": [
+        "Paling Rendah",
+        "Paling Dekat"
+      ]
+    },
+    {
+      "i": 10,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "rumah"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Lepaskan",
+      "caption": false,
+      "narasi": "Saat dahimu menyentuh bumi, lepaskan semua genggaman dan rasa cemasmu tentang esok.",
+      "teks": [
+        "Lepaskan Beban",
+        "Tentang Hari Esok"
+      ]
+    },
+    {
+      "i": 11,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "lentera",
+      "prop": [],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Bisikan",
+      "caption": false,
+      "narasi": "Bumi yang kamu tempati mendengar bisikan lirih yang tidak mampu kamu ucapkan.",
+      "teks": [
+        "Bisikan Lirih",
+        "Yang Terdengar"
+      ]
+    },
+    {
+      "i": 12,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "masjid",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Tenang",
+      "caption": false,
+      "narasi": "Tarik napas perlahan di setiap pergantian gerakan shalat yang kamu lakukan.",
+      "teks": [
+        "Bernapas Tenang",
+        "Di Setiap Gerak"
+      ]
+    },
+    {
+      "i": 13,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Hatimu",
+      "caption": false,
+      "narasi": "Jangan biarkan lisanmu membaca tanpa disimak oleh detak jantungmu sendiri.",
+      "teks": [
+        "Simak Bacaan",
+        "Dengan Hatimu"
+      ]
+    },
+    {
+      "i": 14,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "ruku"
+      ],
+      "sorot": "Rapuh",
+      "caption": false,
+      "narasi": "Rasakan setiap kata pujian sebagai pengakuan bahwa dirimu begitu rapuh tanpa pertolongan-Nya.",
+      "teks": [
+        "Pengakuan Hati",
+        "Yang Rapuh"
+      ]
+    },
+    {
+      "i": 15,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [],
+      "aktor": [
+        "duduk"
+      ],
+      "sorot": "Kedamaian",
+      "caption": false,
+      "narasi": "Ketika kamu berhenti terburu-buru, kedamaian perlahan meresap ke dalam ruang dadamu.",
+      "teks": [
+        "Kedamaian Datang",
+        "Dalam Hening"
+      ]
+    },
+    {
+      "i": 16,
+      "tipe": "poin",
+      "motif": "bulan",
+      "latar": "fajar",
+      "prop": [],
+      "aktor": [
+        "berdoa"
+      ],
+      "sorot": "Dunia",
+      "caption": false,
+      "narasi": "Sujud yang dirasakan sungguh-sungguh akan mengubah cara pandangmu terhadap dunia.",
+      "teks": [
+        "Mengubah Cara",
+        "Memandang Dunia"
+      ]
+    },
+    {
+      "i": 17,
+      "tipe": "renungan",
+      "motif": "bulan",
+      "latar": "cahaya",
+      "prop": [],
+      "aktor": [
+        "berdiri"
+      ],
+      "sorot": "Lapang",
+      "caption": false,
+      "narasi": "Masalahmu mungkin belum selesai, tetapi hatimu menjadi lapang untuk memikulnya.",
+      "teks": [
+        "Hati Lapang",
+        "Menghadapi Ujian"
+      ]
+    },
+    {
+      "i": 18,
+      "tipe": "penutup",
+      "motif": "bulan",
+      "latar": "malam",
+      "prop": [
+        "saf"
+      ],
+      "aktor": [
+        "sujud"
+      ],
+      "sorot": "Ketenangan",
+      "caption": false,
+      "narasi": "Mulai shalat berikutnya, luaskan waktu sujudmu dan rasakan ketenangan yang selama ini kamu cari.",
+      "teks": [
+        "Luaskan Sujud",
+        "Temukan Ketenangan"
+      ],
+      "handle": "@nurverse"
+    }
+  ]
+}
